@@ -30,7 +30,7 @@ contains its interval, then one may add all labels in `B`. -/
 lemma isGood_union_newLabels {D : Finset ℕ} {k W E : ℕ}
     (hD : ∀ d ∈ D, 3 ≤ d) (hW : 2 ≤ W)
     (hgood : IsGood E (labelsBelow D k W))
-    (hmargin : W + 2 * E ≤ capacity D k W) :
+    (hmargin : W + 2 * E ≤ capacity D k W + 1) :
     IsGood E (labelsBelow D k (W + 1)) := by
   classical
   rw [labelsBelow_succ hD hW]
@@ -59,7 +59,8 @@ lemma isGood_union_newLabels {D : Finset ℕ} {k W E : ℕ}
           unfold capacity
           rw [Finset.sum_union hdisj]
         have hpw : p.1 ^ p.2 = W := (Finset.mem_filter.mp hpNew).2.2
-        have hmargin' : p.1 ^ p.2 + 2 * E ≤ ∑ x ∈ labelsBelow D k W ∪ B, x.1 ^ x.2 := by
+        have hmargin' : p.1 ^ p.2 + 2 * E
+            ≤ (∑ x ∈ labelsBelow D k W ∪ B, x.1 ^ x.2) + 1 := by
           rw [hsumu, hpw]
           omega
         have hgoodIns := isGood_insert hpnot (ih hBsub) hmargin'
@@ -213,7 +214,7 @@ theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
     (hcore : AnalyticCore D k) :
     ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
   have hD2 : ∀ d ∈ D, 2 ≤ d := fun d hd => le_trans (by omega) (hD3 d hd)
-  obtain ⟨Y, E, hE, hY, hgoodY, hmargin⟩ := hcore
+  obtain ⟨Y, E, hY, hgoodY, hmargin⟩ := hcore
   have hAll : ∀ n : ℕ, IsGood E (labelsBelow D k (Y + n)) := by
     intro n
     induction n with
@@ -230,7 +231,7 @@ theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
           have hpD : p.1 ∈ D := (Finset.mem_product.mp hpData.1).1
           have hpk : k ≤ p.2 := hpData.2.1
           have hpw : p.1 ^ p.2 = Y + n := hpData.2.2
-          have hm : Y + n + 2 * E ≤ capacity D k (Y + n) :=
+          have hm : Y + n + 2 * E ≤ capacity D k (Y + n) + 1 :=
             hmargin (Y + n) hWY ⟨p, hpD, hpk, hpw⟩
           exact isGood_union_newLabels hD3 hW2 ih hm
   rw [Filter.eventually_atTop]

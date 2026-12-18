@@ -62,10 +62,10 @@ The paper (Sections 3–27) proves this statement for every `D`, `k` satisfying 
 hypotheses of Theorem 1; the analytic content is exactly the existence of `Y`
 and `E`. -/
 def AnalyticCore (D : Finset ℕ) (k : ℕ) : Prop :=
-  ∃ Y E : ℕ, 1 ≤ E ∧ 2 ≤ Y ∧
+  ∃ Y E : ℕ, 2 ≤ Y ∧
     IsGood E (labelsBelow D k Y) ∧
     (∀ W, Y ≤ W →
       (∃ p : ℕ × ℕ, p.1 ∈ D ∧ k ≤ p.2 ∧ p.1 ^ p.2 = W) →
-      W + 2 * E ≤ capacity D k W)
+      W + 2 * E ≤ capacity D k W + 1)
 
 end Erdos124.Lead

@@ -77,7 +77,7 @@ lemma labelSubsetSums_mono {T U : Finset (ℕ × ℕ)} (h : T ⊆ U) :
 provided the old total weight exceeds the new label's weight by `2 * E`. -/
 lemma isGood_insert {E : ℕ} {T : Finset (ℕ × ℕ)} {p : ℕ × ℕ}
     (hp : p ∉ T) (hgood : IsGood E T)
-    (hmargin : p.1 ^ p.2 + 2 * E ≤ ∑ x ∈ T, x.1 ^ x.2) :
+    (hmargin : p.1 ^ p.2 + 2 * E ≤ (∑ x ∈ T, x.1 ^ x.2) + 1) :
     IsGood E (insert p T) := by
   intro n hn hnle
   have hsum : (∑ x ∈ insert p T, x.1 ^ x.2) = (∑ x ∈ T, x.1 ^ x.2) + p.1 ^ p.2 := by
