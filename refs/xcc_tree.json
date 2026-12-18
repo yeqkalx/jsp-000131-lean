@@ -1,0 +1,3025 @@
+{
+  "sha": "5fe04774e75dbfac811c45d1bc235a38c5e97838",
+  "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/5fe04774e75dbfac811c45d1bc235a38c5e97838",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18fa74fb6bf02c259aac998a6663489219b432fc",
+      "size": 66,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/18fa74fb6bf02c259aac998a6663489219b432fc"
+    },
+    {
+      "path": "AUTHORS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b9ba2a1531d72420807409c9fd605d5dad47383",
+      "size": 608,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7b9ba2a1531d72420807409c9fd605d5dad47383"
+    },
+    {
+      "path": "JspBounties",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa78b7d104f7dabb86fe7324612e7e4158a93d5a",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/aa78b7d104f7dabb86fe7324612e7e4158a93d5a"
+    },
+    {
+      "path": "JspBounties/Basic.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "623665f407115f58307dadafe2f18c9919021c33",
+      "size": 448,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/623665f407115f58307dadafe2f18c9919021c33"
+    },
+    {
+      "path": "JspBounties/Erdos124.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "996e14e474e407ea90841ad9d30d69f3a9b3959a",
+      "size": 41025,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/996e14e474e407ea90841ad9d30d69f3a9b3959a"
+    },
+    {
+      "path": "JspBounties/Erdos131.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7415ab27fbe877e3cf700b8a3276b08c718a1bd",
+      "size": 19409,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a7415ab27fbe877e3cf700b8a3276b08c718a1bd"
+    },
+    {
+      "path": "JspBounties/Erdos216.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c97e4b7579a9bb20ef5a4387fef200c1da0b6ebe",
+      "size": 18186,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c97e4b7579a9bb20ef5a4387fef200c1da0b6ebe"
+    },
+    {
+      "path": "JspBounties/Erdos238.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1da777b74d0cee62f4f7ba4b19a47a01f2ec38c5",
+      "size": 15762,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1da777b74d0cee62f4f7ba4b19a47a01f2ec38c5"
+    },
+    {
+      "path": "JspBounties/Erdos261.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bb2de8888a16efc25d9989700dbb422fb7c978d",
+      "size": 25635,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9bb2de8888a16efc25d9989700dbb422fb7c978d"
+    },
+    {
+      "path": "JspBounties/Erdos273.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44cef4ecacfbaa8937507980fc76938f2d0ecb2e",
+      "size": 5709,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/44cef4ecacfbaa8937507980fc76938f2d0ecb2e"
+    },
+    {
+      "path": "JspBounties/Erdos287.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2def7b2c02d72edd8c831c17e9ad2e290e4a5a86",
+      "size": 23947,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2def7b2c02d72edd8c831c17e9ad2e290e4a5a86"
+    },
+    {
+      "path": "JspBounties/Erdos291_367.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d044a94da30f6ba6d0d2e7ca93be7705342ba4ba",
+      "size": 22464,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d044a94da30f6ba6d0d2e7ca93be7705342ba4ba"
+    },
+    {
+      "path": "JspBounties/Erdos302.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d4209a7b76e2e52884e371d8c23ebd5dbdbb011",
+      "size": 9896,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5d4209a7b76e2e52884e371d8c23ebd5dbdbb011"
+    },
+    {
+      "path": "JspBounties/Erdos319.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe54f1f26f2843d350abe49f121e64e71db82a1c",
+      "size": 14883,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fe54f1f26f2843d350abe49f121e64e71db82a1c"
+    },
+    {
+      "path": "JspBounties/Erdos338.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "212bd5ee037d46445be06831806c6e9e32d4fb6f",
+      "size": 14756,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/212bd5ee037d46445be06831806c6e9e32d4fb6f"
+    },
+    {
+      "path": "JspBounties/Erdos348.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60a2e8c7b57eb4332746672e6920f1770cc6cd19",
+      "size": 78764,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/60a2e8c7b57eb4332746672e6920f1770cc6cd19"
+    },
+    {
+      "path": "JspBounties/Erdos364_366.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2add4f798825fe691b6d577e1206643ce80cdda",
+      "size": 10083,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a2add4f798825fe691b6d577e1206643ce80cdda"
+    },
+    {
+      "path": "JspBounties/Erdos365.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "621e3a502c5c62b70a8962015bc545f7bc8cd97a",
+      "size": 15265,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/621e3a502c5c62b70a8962015bc545f7bc8cd97a"
+    },
+    {
+      "path": "JspBounties/Erdos372.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1b0d8130c064d151db47e3e3e42a11e4c8db0e3",
+      "size": 12299,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d1b0d8130c064d151db47e3e3e42a11e4c8db0e3"
+    },
+    {
+      "path": "JspBounties/Erdos413.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27b9d5d5544f48d161ebe95c44ae4c3d47c11ea3",
+      "size": 14821,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/27b9d5d5544f48d161ebe95c44ae4c3d47c11ea3"
+    },
+    {
+      "path": "JspBounties/Erdos44.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce4a09c30f3dfc868eaeb3ef2f5a1bb4cf74288a",
+      "size": 27792,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ce4a09c30f3dfc868eaeb3ef2f5a1bb4cf74288a"
+    },
+    {
+      "path": "JspBounties/Erdos488.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69c08fea9084b98f226db4dd28db982a79b99e4b",
+      "size": 19351,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/69c08fea9084b98f226db4dd28db982a79b99e4b"
+    },
+    {
+      "path": "JspBounties/Erdos503.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37d7b97fed80d92b49d3dc8d294740a3b2521ed0",
+      "size": 40579,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/37d7b97fed80d92b49d3dc8d294740a3b2521ed0"
+    },
+    {
+      "path": "JspBounties/Erdos575.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "625ab98c215c4a0f5b5215954104a191e8baac65",
+      "size": 11723,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/625ab98c215c4a0f5b5215954104a191e8baac65"
+    },
+    {
+      "path": "JspBounties/Erdos602.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "516a829121933946b21791365696cb063455b2be",
+      "size": 24185,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/516a829121933946b21791365696cb063455b2be"
+    },
+    {
+      "path": "JspBounties/Erdos657.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3edfde55036376914484f131626bbef2a4b9657",
+      "size": 17801,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b3edfde55036376914484f131626bbef2a4b9657"
+    },
+    {
+      "path": "JspBounties/Erdos670.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "761dc4293d39d01d3c08b732be90c223979ea1c6",
+      "size": 20538,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/761dc4293d39d01d3c08b732be90c223979ea1c6"
+    },
+    {
+      "path": "JspBounties/Erdos672.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5bf6f13465469774aa5af62fb38864f71a3e96a",
+      "size": 40947,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c5bf6f13465469774aa5af62fb38864f71a3e96a"
+    },
+    {
+      "path": "JspBounties/Erdos699.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33016b40d82ab6658c7aea4feb7c85f3022df503",
+      "size": 11201,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/33016b40d82ab6658c7aea4feb7c85f3022df503"
+    },
+    {
+      "path": "JspBounties/Erdos711.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b29dde1f9e07153dedbb818afb1fe9b87132dce9",
+      "size": 24248,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b29dde1f9e07153dedbb818afb1fe9b87132dce9"
+    },
+    {
+      "path": "JspBounties/Erdos727_273.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc98c6e32aeb52c6e7a0690b846b108830e7694a",
+      "size": 42701,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/cc98c6e32aeb52c6e7a0690b846b108830e7694a"
+    },
+    {
+      "path": "JspBounties/Erdos80_596_668.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc50e11fa373ef66645fca054f5611b903f55911",
+      "size": 69222,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fc50e11fa373ef66645fca054f5611b903f55911"
+    },
+    {
+      "path": "JspBounties/Erdos835.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e2ed5f77544cb17cfd704cec7b7b13905a88d5c",
+      "size": 36671,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6e2ed5f77544cb17cfd704cec7b7b13905a88d5c"
+    },
+    {
+      "path": "JspBounties/Erdos885.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4c6b3ee72d944c702fe52fb2b331651ff3e1a19",
+      "size": 20409,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c4c6b3ee72d944c702fe52fb2b331651ff3e1a19"
+    },
+    {
+      "path": "JspBounties/Erdos939.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a13858e3a0e4e55a3cee17258921abfdb7d0990",
+      "size": 56621,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3a13858e3a0e4e55a3cee17258921abfdb7d0990"
+    },
+    {
+      "path": "JspBounties/Erdos940.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8a6a7802444f0ecd4f0562d7b65ca50b6ff3388",
+      "size": 10442,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b8a6a7802444f0ecd4f0562d7b65ca50b6ff3388"
+    },
+    {
+      "path": "JspBounties/ErdosGraph.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb9350dda8c5ed1ab0450d8f2ac07c9855fab458",
+      "size": 136561,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/eb9350dda8c5ed1ab0450d8f2ac07c9855fab458"
+    },
+    {
+      "path": "NEXT_STRATEGY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c02edcfb3e4ad95992b3de41cf8ee75fe1fc62c",
+      "size": 8918,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3c02edcfb3e4ad95992b3de41cf8ee75fe1fc62c"
+    },
+    {
+      "path": "PROJECT_REPORT_AND_PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5d1f76c65964167cff1b41076d308e7801729b6",
+      "size": 24425,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d5d1f76c65964167cff1b41076d308e7801729b6"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5097e60389481ed78278cec8e2be18e8d75ee879",
+      "size": 14324,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5097e60389481ed78278cec8e2be18e8d75ee879"
+    },
+    {
+      "path": "check_lean.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1934c008ddd36fd744789aa5863745b30ba423d8",
+      "size": 132,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1934c008ddd36fd744789aa5863745b30ba423d8"
+    },
+    {
+      "path": "lake-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "479bc15320baaec9bfade96ff3521fb693bcae1f",
+      "size": 3145,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/479bc15320baaec9bfade96ff3521fb693bcae1f"
+    },
+    {
+      "path": "lakefile.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feb6c51a84d4f2e73285dcebc4b6648b3d6df7f1",
+      "size": 360,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/feb6c51a84d4f2e73285dcebc4b6648b3d6df7f1"
+    },
+    {
+      "path": "lean-toolchain",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "size": 25,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    {
+      "path": "reports",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b2b4077ad7946ae52b1cf768d980cf2da4e8c63c",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/b2b4077ad7946ae52b1cf768d980cf2da4e8c63c"
+    },
+    {
+      "path": "reports/Erdos124_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "684be2bbec13e97af4ab371b86917c0b1bc2896e",
+      "size": 7631,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/684be2bbec13e97af4ab371b86917c0b1bc2896e"
+    },
+    {
+      "path": "reports/Erdos131_365_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6348d2cbe46687ea2dd3b6b5d919f6b8971f642f",
+      "size": 7236,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6348d2cbe46687ea2dd3b6b5d919f6b8971f642f"
+    },
+    {
+      "path": "reports/Erdos287_672_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2c1d67c3d956ec054263fde77114c01637dacf3",
+      "size": 8020,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a2c1d67c3d956ec054263fde77114c01637dacf3"
+    },
+    {
+      "path": "reports/Erdos291_367_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dc3362071566bff2964298a03c48fd7895daa72",
+      "size": 5798,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5dc3362071566bff2964298a03c48fd7895daa72"
+    },
+    {
+      "path": "reports/Erdos348_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfcf5c82e74075eeaab27b0aecc6be8069910b62",
+      "size": 7713,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dfcf5c82e74075eeaab27b0aecc6be8069910b62"
+    },
+    {
+      "path": "reports/Erdos488_699_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f6d86229437ee08e0a88f83d90479ebc9dc4a12",
+      "size": 7797,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2f6d86229437ee08e0a88f83d90479ebc9dc4a12"
+    },
+    {
+      "path": "reports/Erdos670_602_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5e6a756af770e2ea240ec8d4ace1d8014db362b",
+      "size": 5580,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e5e6a756af770e2ea240ec8d4ace1d8014db362b"
+    },
+    {
+      "path": "reports/Erdos727_273_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd1b4b3c17804c33909aebe2ac0ebb10abef96d6",
+      "size": 5554,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/bd1b4b3c17804c33909aebe2ac0ebb10abef96d6"
+    },
+    {
+      "path": "reports/Erdos80_596_668_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d2bcbf4a1a5550fe4638826593c466b17dbc724",
+      "size": 7265,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2d2bcbf4a1a5550fe4638826593c466b17dbc724"
+    },
+    {
+      "path": "reports/Erdos835_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cf89820f937328cb657d1194e39c4b2e6e32d9a",
+      "size": 10129,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2cf89820f937328cb657d1194e39c4b2e6e32d9a"
+    },
+    {
+      "path": "reports/Erdos939_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc63d7ac8dd0a97ee7c9a645c2b6563f937558e",
+      "size": 5788,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0cc63d7ac8dd0a97ee7c9a645c2b6563f937558e"
+    },
+    {
+      "path": "reports/ErdosGraph_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7caea202a1e37a0119e872a0cddea4485cb99e16",
+      "size": 13871,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7caea202a1e37a0119e872a0cddea4485cb99e16"
+    },
+    {
+      "path": "reports/NewMainQuestions_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4a47c840c406073967f8cceeb7e530b48f1c068",
+      "size": 9325,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c4a47c840c406073967f8cceeb7e530b48f1c068"
+    },
+    {
+      "path": "reports/SolvedNoLean_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71850aa9d27f6fbca07fec64855065dd3e4a82f7",
+      "size": 15647,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/71850aa9d27f6fbca07fec64855065dd3e4a82f7"
+    },
+    {
+      "path": "reports/SystematicHunter_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "831f89ef989df807bf3acb1f021930177d1b0c79",
+      "size": 12789,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/831f89ef989df807bf3acb1f021930177d1b0c79"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fd8ffc4d293b75cc61636757f2c95e3310f69361",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/fd8ffc4d293b75cc61636757f2c95e3310f69361"
+    },
+    {
+      "path": "scripts/analyze_176_fc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6442a99ccba3c155944909d59a17218a06ff6c90",
+      "size": 1509,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6442a99ccba3c155944909d59a17218a06ff6c90"
+    },
+    {
+      "path": "scripts/analyze_5_and_open.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32045fc3e649eb4d795e15e546a2116bf94a927b",
+      "size": 1680,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/32045fc3e649eb4d795e15e546a2116bf94a927b"
+    },
+    {
+      "path": "scripts/build_mapping.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "376823072f240e224f3a215dc12f04363279427e",
+      "size": 2814,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/376823072f240e224f3a215dc12f04363279427e"
+    },
+    {
+      "path": "scripts/check_exact_erdos.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e67313a1fbfbcc57993b210f8275203f5fcd429f",
+      "size": 2330,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e67313a1fbfbcc57993b210f8275203f5fcd429f"
+    },
+    {
+      "path": "scripts/check_fc_solved.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4e06be644916f7636ff4554c1fc698f4bf24c0c",
+      "size": 1273,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b4e06be644916f7636ff4554c1fc698f4bf24c0c"
+    },
+    {
+      "path": "scripts/discover_opportunities.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b334173a8efefee5e19aea8507f87c8cacfdca23",
+      "size": 7054,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b334173a8efefee5e19aea8507f87c8cacfdca23"
+    },
+    {
+      "path": "scripts/find_main_solved_in_176.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6f8e9165c024a5d76a5eb6364b724b864c8f125",
+      "size": 1670,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d6f8e9165c024a5d76a5eb6364b724b864c8f125"
+    },
+    {
+      "path": "scripts/find_unformalized_targets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "781699e12550b4dbd81b81fb1a7fa5ac163b3924",
+      "size": 4947,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/781699e12550b4dbd81b81fb1a7fa5ac163b3924"
+    },
+    {
+      "path": "scripts/inspect_plby_files.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2700489d4b73fdb34f1e5a995d14b20445d3db",
+      "size": 1842,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9b2700489d4b73fdb34f1e5a995d14b20445d3db"
+    },
+    {
+      "path": "scripts/inspect_targets_detail.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dc0ae34f6a061bedb667735dbefe9b6aedb316f",
+      "size": 686,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6dc0ae34f6a061bedb667735dbefe9b6aedb316f"
+    },
+    {
+      "path": "scripts/jsp_erdos_map.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcc181c9fa7ea770509451f4d81f654529d6628a",
+      "size": 13483,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fcc181c9fa7ea770509451f4d81f654529d6628a"
+    },
+    {
+      "path": "scripts/map_problems.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49f1b53d9fc28a9cbe366586b4a8e6c1d4389d3f",
+      "size": 1900,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/49f1b53d9fc28a9cbe366586b4a8e6c1d4389d3f"
+    },
+    {
+      "path": "scripts/problem_mapping.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b007f2644e04e5791ae602f27335297ede4f5ccc",
+      "size": 429,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b007f2644e04e5791ae602f27335297ede4f5ccc"
+    },
+    {
+      "path": "scripts/select_batch_problems.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7401c926c2e77d3a7b4dda458cd1aa6170c465c8",
+      "size": 2187,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7401c926c2e77d3a7b4dda458cd1aa6170c465c8"
+    },
+    {
+      "path": "scripts/select_top_targets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2885df6329c229464021fac1610dcc1ced1190d7",
+      "size": 2886,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2885df6329c229464021fac1610dcc1ced1190d7"
+    },
+    {
+      "path": "scripts/test_problem_mapping.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbc5cd507c0257dbd113016741f57b82573e1701",
+      "size": 1975,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dbc5cd507c0257dbd113016741f57b82573e1701"
+    },
+    {
+      "path": "verification",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "37a8a884b2b61e4bd7dc68394b96885e69dc4b33",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/37a8a884b2b61e4bd7dc68394b96885e69dc4b33"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7362e9a0be43d1cd8aa31f4355f4a6edbe524e6b",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/7362e9a0be43d1cd8aa31f4355f4a6edbe524e6b"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/CORE_REVIEWS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73c4bb00c0aa936fd39c3615462485380637af34",
+      "size": 11143,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/73c4bb00c0aa936fd39c3615462485380637af34"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/E632-axioms.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da036d211a5551e9c225315efc5309e12bce64f1",
+      "size": 84,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/da036d211a5551e9c225315efc5309e12bce64f1"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/E632-build-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d880ba46d372f5bb362ae49ed7259d69043f6e4",
+      "size": 2118,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7d880ba46d372f5bb362ae49ed7259d69043f6e4"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/E632-replay-result.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d91496d848f0e7452fd837f471cc29e58b07fa0",
+      "size": 111,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9d91496d848f0e7452fd837f471cc29e58b07fa0"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/ENDPOINT_SPOT_CHECKS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2db86fe45a3f3660abcb9cf370616bd9defcda5",
+      "size": 3878,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a2db86fe45a3f3660abcb9cf370616bd9defcda5"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/EVIDENCE_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "996d7ece2d42c093b0989aee8c1afd21309bd4a1",
+      "size": 1766,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/996d7ece2d42c093b0989aee8c1afd21309bd4a1"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/POOL_CORRECTION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3020e0c57d1a59048c894ea99ce34647c34d6b79",
+      "size": 5759,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3020e0c57d1a59048c894ea99ce34647c34d6b79"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b828ad633b35251aea11e5a9226f95b5f6b6ef0",
+      "size": 8801,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1b828ad633b35251aea11e5a9226f95b5f6b6ef0"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/RECENT_PAPER_LEADS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7261e32a8568421b0afbb4843ccb1e471ebc0668",
+      "size": 4879,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7261e32a8568421b0afbb4843ccb1e471ebc0668"
+    },
+    {
+      "path": "verification/2026-10-19-discovery-round2/RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd04b7dcd015857750d13eb04ab9900c34e533d9",
+      "size": 1735,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fd04b7dcd015857750d13eb04ab9900c34e533d9"
+    },
+    {
+      "path": "verification/2026-10-19-discovery",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04449dc5dd6badbb6e6f5b84c4a92fbe5b645196",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/04449dc5dd6badbb6e6f5b84c4a92fbe5b645196"
+    },
+    {
+      "path": "verification/2026-10-19-discovery/CANDIDATE_LEDGER.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1703cb7f4a34802d3a824acf098263da3636cff",
+      "size": 450170,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b1703cb7f4a34802d3a824acf098263da3636cff"
+    },
+    {
+      "path": "verification/2026-10-19-discovery/E1114-independent-compile.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5901cb12e5678eed0e740ea13db6ac0ca0222e98",
+      "size": 504,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5901cb12e5678eed0e740ea13db6ac0ca0222e98"
+    },
+    {
+      "path": "verification/2026-10-19-discovery/E1114-independent-compile.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0175a26537f5c7008b97f27ec92d1bef49fd21a5",
+      "size": 82,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0175a26537f5c7008b97f27ec92d1bef49fd21a5"
+    },
+    {
+      "path": "verification/2026-10-19-discovery/EVIDENCE_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "459c228cfbbdb608c507c11e288becd4447588ad",
+      "size": 1504,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/459c228cfbbdb608c507c11e288becd4447588ad"
+    },
+    {
+      "path": "verification/2026-10-19-discovery/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "097959212b6fd5620dab10d69ecdd96d9a12bba3",
+      "size": 8626,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/097959212b6fd5620dab10d69ecdd96d9a12bba3"
+    },
+    {
+      "path": "verification/2026-10-19-discovery/RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4deae1732713ee9e12b2220a673d455fa13a9a47",
+      "size": 1565,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4deae1732713ee9e12b2220a673d455fa13a9a47"
+    },
+    {
+      "path": "verification/2026-10-19-focused",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f8c4356754336f79ba5e7468f35a2e74db06f1e2",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/f8c4356754336f79ba5e7468f35a2e74db06f1e2"
+    },
+    {
+      "path": "verification/2026-10-19-focused/CANDIDATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d673e44e776305d5ecc0d95982c96df40addee4e",
+      "size": 2501,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d673e44e776305d5ecc0d95982c96df40addee4e"
+    },
+    {
+      "path": "verification/2026-10-19-focused/MAPPING_CORRECTIONS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "493aa8e1e14563af4633b2d0ae8e139554833bbd",
+      "size": 816,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/493aa8e1e14563af4633b2d0ae8e139554833bbd"
+    },
+    {
+      "path": "verification/2026-10-19-focused/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d619adedd4db3b4b68059554a406a751eafcaa5f",
+      "size": 3860,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d619adedd4db3b4b68059554a406a751eafcaa5f"
+    },
+    {
+      "path": "verification/2026-10-19-focused/RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c81fa02f4f0f5118280332e1262faae5918df612",
+      "size": 848,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c81fa02f4f0f5118280332e1262faae5918df612"
+    },
+    {
+      "path": "verification/2026-10-19-focused/SOURCES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a44ac51b5243393ce9e2d2898f9454c64e430573",
+      "size": 1897,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a44ac51b5243393ce9e2d2898f9454c64e430573"
+    },
+    {
+      "path": "verification/2026-10-19-parallel",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "37d6bf07de9910243e347680f888e5bca079f85f",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/37d6bf07de9910243e347680f888e5bca079f85f"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/AGENTS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df368f815a79ba082836ace90fb20ed937720e81",
+      "size": 3655,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/df368f815a79ba082836ace90fb20ed937720e81"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/CAMPAIGN_LEDGER.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36b94d8f83e15379a35da701f5b71ee809f3144b",
+      "size": 41590,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/36b94d8f83e15379a35da701f5b71ee809f3144b"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/CAMPAIGN_SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79d0594abf1fe5734d056ad2ce82c077b3f05534",
+      "size": 9624,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/79d0594abf1fe5734d056ad2ce82c077b3f05534"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/DENSITY_FOLLOWUP.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53eef0a63233457f7970e724085fd2b50a57bcac",
+      "size": 5196,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/53eef0a63233457f7970e724085fd2b50a57bcac"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/DENSITY_FOLLOWUP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4414510430a70e3e999aa8f1ae008ca792e90958",
+      "size": 13154,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4414510430a70e3e999aa8f1ae008ca792e90958"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-ExactTargets.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "032fdd5a8cec1d9d621768dce570cd398f512171",
+      "size": 810,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/032fdd5a8cec1d9d621768dce570cd398f512171"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-MATHEMATICAL-PROOF.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff47d6b02932aef761c8790a0fa2a5ac2754b30c",
+      "size": 5040,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ff47d6b02932aef761c8790a0fa2a5ac2754b30c"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-build.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce1dfe396686cbd896008f78daa9b747c1b986d2",
+      "size": 231,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ce1dfe396686cbd896008f78daa9b747c1b986d2"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-exact-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55388d7b6f5926b2d1b964c9e193d43f9bdc4ce9",
+      "size": 1032,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/55388d7b6f5926b2d1b964c9e193d43f9bdc4ce9"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-final-source.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8b84e34a13098176b7be43ac52a9716deca78d7",
+      "size": 499,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a8b84e34a13098176b7be43ac52a9716deca78d7"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-independent.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c83ee8a9ac0bed137aa39f4e1dd492f476b60f5",
+      "size": 649,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1c83ee8a9ac0bed137aa39f4e1dd492f476b60f5"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-kernel-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97fb94e8f240be0cafd61c0fb8f999e30bf02a4f",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/97fb94e8f240be0cafd61c0fb8f999e30bf02a4f"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Erdos885-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "127167b5d9c967a10ff721889d900b56901fa130",
+      "size": 1933,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/127167b5d9c967a10ff721889d900b56901fa130"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/FINAL_STATE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b42aa860ed5c5bcc1a7d78961fcd889a023c3fc",
+      "size": 537,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9b42aa860ed5c5bcc1a7d78961fcd889a023c3fc"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/GROUPS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e232f33d34407e9bc52cbaf6fd1e316da8f0595",
+      "size": 6389,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6e232f33d34407e9bc52cbaf6fd1e316da8f0595"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/Independent885.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cb836086604dd3dfc9aa74643fb2b953f3764cd",
+      "size": 3883,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8cb836086604dd3dfc9aa74643fb2b953f3764cd"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/PR5095-published.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0380008bf377fa8d23540d89cdf269403d3dab4e",
+      "size": 468,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0380008bf377fa8d23540d89cdf269403d3dab4e"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfed71ac49eb47006c7c28d85a7143374aeec612",
+      "size": 4085,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dfed71ac49eb47006c7c28d85a7143374aeec612"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration-checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fee962748eb124476b1381cbf68626377ca43da",
+      "size": 3079,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4fee962748eb124476b1381cbf68626377ca43da"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07f533eff3d4f889530c7b5acdf95a1795937ca7",
+      "size": 3247,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/07f533eff3d4f889530c7b5acdf95a1795937ca7"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4f3fed365ed70f2db903a32c69fe4a3cbb08d892",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/4f3fed365ed70f2db903a32c69fe4a3cbb08d892"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos338-Targets.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8cf7782e050e2622c930701df805069822d3388",
+      "size": 244,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d8cf7782e050e2622c930701df805069822d3388"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos338-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cce2bef5865e3c3d04f1b7406c928e56d6cce28",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3cce2bef5865e3c3d04f1b7406c928e56d6cce28"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos338-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0602b8c9428ff8de8bb2e10c7fc90cf000deaab6",
+      "size": 581,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0602b8c9428ff8de8bb2e10c7fc90cf000deaab6"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos413-Targets.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004042f74c07d59a894c72d10522853755417ba0",
+      "size": 125,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/004042f74c07d59a894c72d10522853755417ba0"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos413-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39db025851875a9b523cd5970e03347c69a78cbc",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/39db025851875a9b523cd5970e03347c69a78cbc"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos413-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baac68330a0789ba5afe150602dec28279cbc1d6",
+      "size": 407,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/baac68330a0789ba5afe150602dec28279cbc1d6"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos44-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dadeabd8bae5bd169f53ee12620148d8c7eafc68",
+      "size": 30,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dadeabd8bae5bd169f53ee12620148d8c7eafc68"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos602-Targets.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fd71fc2290450985b01cbae3b75e5e1f727c211",
+      "size": 1086,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4fd71fc2290450985b01cbae3b75e5e1f727c211"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos602-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea977ca160a7c0060f99287a67a75da5103959e0",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ea977ca160a7c0060f99287a67a75da5103959e0"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos602-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "769002a4161a0b34cdbc883ce719da9426f8cda3",
+      "size": 3444,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/769002a4161a0b34cdbc883ce719da9426f8cda3"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos699-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36a8d74e6425c5cbe8f6a2cc5ab82fca69a38be4",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/36a8d74e6425c5cbe8f6a2cc5ab82fca69a38be4"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos80_596_668-Targets.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e9292513988731761f6fb7505bf0388b4725d46",
+      "size": 617,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2e9292513988731761f6fb7505bf0388b4725d46"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos80_596_668-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09a5ce3abc6c24579101670400a876cc3d4eb994",
+      "size": 38,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/09a5ce3abc6c24579101670400a876cc3d4eb994"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/integration/Erdos80_596_668-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a57c8fdd5ec759a2590eb60253e04d5f81b632dd",
+      "size": 1984,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a57c8fdd5ec759a2590eb60253e04d5f81b632dd"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/lake-build.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d0453eaf60efd5d0956330005e66252d4d98c49",
+      "size": 7082,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2d0453eaf60efd5d0956330005e66252d4d98c49"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/lake-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66b79905f5b53dc2474e26ddde1af0a001f85496",
+      "size": 37050,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/66b79905f5b53dc2474e26ddde1af0a001f85496"
+    },
+    {
+      "path": "verification/2026-10-19-parallel/partial-pr-updates.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8da1c5efc8af364fd5153dca0a3d5ad0ca3b4be",
+      "size": 2621,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c8da1c5efc8af364fd5153dca0a3d5ad0ca3b4be"
+    },
+    {
+      "path": "verification/2026-10-19-repairs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3c33077325deca180b9e87b505d802b8cd32aa9e",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/3c33077325deca180b9e87b505d802b8cd32aa9e"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos124-RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c87e6ce2ff56ccb30ec74ff2b9bee9ff9724b3c9",
+      "size": 346,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c87e6ce2ff56ccb30ec74ff2b9bee9ff9724b3c9"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos124-STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "febe6620d715999bc4a246ae596e8817d64c715d",
+      "size": 5156,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/febe6620d715999bc4a246ae596e8817d64c715d"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos261-STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4aa78e1fe51ee0e2bd9cfce2d92f2ccea7a2f1e",
+      "size": 5288,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c4aa78e1fe51ee0e2bd9cfce2d92f2ccea7a2f1e"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos672-RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5801d621a23e2c9d7cf85902e904e52595e579dd",
+      "size": 958,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5801d621a23e2c9d7cf85902e904e52595e579dd"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos672-REVIEW-672-FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd609eb159207b896cca650ad1537f53119a165b",
+      "size": 9274,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fd609eb159207b896cca650ad1537f53119a165b"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos711-RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14749583d103dbd104fafebf0aa052b6981cade1",
+      "size": 280,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/14749583d103dbd104fafebf0aa052b6981cade1"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos711-ROUTE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20ad1883d3ecbdf70f096011260acde9eed4d1ba",
+      "size": 2294,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/20ad1883d3ecbdf70f096011260acde9eed4d1ba"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos727_273-RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ce6a583f1ceea715f0e41c85679f30719d868e0",
+      "size": 391,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4ce6a583f1ceea715f0e41c85679f30719d868e0"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos727_273-STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83edf6e4127131d757d9f8274bb87fc6661589df",
+      "size": 4406,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/83edf6e4127131d757d9f8274bb87fc6661589df"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos939-SOURCES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dae06c3b38f6e31c1ecba95a5462776c00dceca5",
+      "size": 2153,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dae06c3b38f6e31c1ecba95a5462776c00dceca5"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/Erdos939-qa-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e466172201345a2d2529228903376aa1182832de",
+      "size": 914,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e466172201345a2d2529228903376aa1182832de"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50a04ee87585b8d0258639048acdb46ecb98d651",
+      "size": 5098,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/50a04ee87585b8d0258639048acdb46ecb98d651"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REPAIR_QUEUE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64ee02d7380ab9f5a761464f225a6007e3adcf9e",
+      "size": 29400,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/64ee02d7380ab9f5a761464f225a6007e3adcf9e"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REPAIR_QUEUE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dab0d463601d789170e63b39c09b688752bffdbc",
+      "size": 20847,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dab0d463601d789170e63b39c09b688752bffdbc"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REVIEW-124-261.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f96803da6c7eeb710a8abcc918209b665cf44aa4",
+      "size": 6887,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f96803da6c7eeb710a8abcc918209b665cf44aa4"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REVIEW-238-372.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbf4a185cce5f4d0b623e39f5b567a810d1e2991",
+      "size": 5742,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/bbf4a185cce5f4d0b623e39f5b567a810d1e2991"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REVIEW-711.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "401d16991178328d78b34b867949549e5d3c8d31",
+      "size": 10903,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/401d16991178328d78b34b867949549e5d3c8d31"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REVIEW-727.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ed0aa90dd00f9676c8405d4eac356627dbedae3",
+      "size": 7306,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2ed0aa90dd00f9676c8405d4eac356627dbedae3"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REVIEW-939.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a228630df2a932e45389fe9029f90eca21e7dd04",
+      "size": 6193,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a228630df2a932e45389fe9029f90eca21e7dd04"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/REVIEW_STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e19cb358fc390ab31c8f746bf72711d857cec01",
+      "size": 2011,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7e19cb358fc390ab31c8f746bf72711d857cec01"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "10e4c9040b49bab353a14fd1628145b30dde5992",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/10e4c9040b49bab353a14fd1628145b30dde5992"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos124.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c22e9bb9494e9bf172260689940caee9ab8cae1f",
+      "size": 353,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c22e9bb9494e9bf172260689940caee9ab8cae1f"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos238.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1650486797c54bf02606b4c5b489a76336179d4",
+      "size": 137,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c1650486797c54bf02606b4c5b489a76336179d4"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos261.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ce8259e2855ded3d820c134544d52be834e19e0",
+      "size": 411,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5ce8259e2855ded3d820c134544d52be834e19e0"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos372.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afd196a54a1279f2de96743bbb17dba8cbf78aa2",
+      "size": 143,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/afd196a54a1279f2de96743bbb17dba8cbf78aa2"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos672.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23fd2f99a4bb1422dce8b178dd9ad1c14703df48",
+      "size": 175,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/23fd2f99a4bb1422dce8b178dd9ad1c14703df48"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos711.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dfcbe216884523351a458031e5275839fff1958",
+      "size": 185,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4dfcbe216884523351a458031e5275839fff1958"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos727_273.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c86ed3d2036cc10989424e0bb05b3ad55ae4828f",
+      "size": 559,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c86ed3d2036cc10989424e0bb05b3ad55ae4828f"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/checks/Erdos939.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39503cd6ef3c540649651b9d1788ba573df2edd9",
+      "size": 145,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/39503cd6ef3c540649651b9d1788ba573df2edd9"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/lake-build.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f85e9b65aee2fb701743b833a2be134f6f37223",
+      "size": 955,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7f85e9b65aee2fb701743b833a2be134f6f37223"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "12ed8703924444377bffe6b5d107ffd07700d792",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/12ed8703924444377bffe6b5d107ffd07700d792"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-all-theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fde278416914e8dcc7aa5579f2a68321a0510bcb",
+      "size": 23370,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fde278416914e8dcc7aa5579f2a68321a0510bcb"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c180fb13f330905297ebdf433b8e0cc3584f803",
+      "size": 2560,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2c180fb13f330905297ebdf433b8e0cc3584f803"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-exact-checks.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c964fb586e262de2bb5bf73ef675c2bf360334b",
+      "size": 1770,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0c964fb586e262de2bb5bf73ef675c2bf360334b"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d01a57a22ad9d92c4d73f50522b21a89194c313",
+      "size": 961,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2d01a57a22ad9d92c4d73f50522b21a89194c313"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-green.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c964fb586e262de2bb5bf73ef675c2bf360334b",
+      "size": 1770,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0c964fb586e262de2bb5bf73ef675c2bf360334b"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-kernel-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61638e13673918a8182f4eee3b156d7d2d7fdc5c",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/61638e13673918a8182f4eee3b156d7d2d7fdc5c"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos124-kernel.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61638e13673918a8182f4eee3b156d7d2d7fdc5c",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/61638e13673918a8182f4eee3b156d7d2d7fdc5c"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos238-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "134a6c8d30c53ee6e9824044f00968660e17cd07",
+      "size": 907,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/134a6c8d30c53ee6e9824044f00968660e17cd07"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos238-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26f7e141d200b6d8c1695406e8a3dd7fb0c25fdc",
+      "size": 490,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/26f7e141d200b6d8c1695406e8a3dd7fb0c25fdc"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos238-kernel.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab68cd5e4d5b6c172745bc26ac6eb3f6c59fc04",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5ab68cd5e4d5b6c172745bc26ac6eb3f6c59fc04"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos261-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fa9b21eef11ddddbe485f0359de46d6779d7ae7",
+      "size": 1638,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5fa9b21eef11ddddbe485f0359de46d6779d7ae7"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos261-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b1577195dfcdf13bbf4835e6b04301e72303e07",
+      "size": 876,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4b1577195dfcdf13bbf4835e6b04301e72303e07"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos261-green-final.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0152803fda57cedb98f5ccc714818fb052ac3b12",
+      "size": 1121,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0152803fda57cedb98f5ccc714818fb052ac3b12"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos261-kernel.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac0ba3ea39e3ca7e75db16a411d0f66f233ffbe",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3ac0ba3ea39e3ca7e75db16a411d0f66f233ffbe"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos372-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "382dcd5f8efb06e846dac16f626944c987734234",
+      "size": 922,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/382dcd5f8efb06e846dac16f626944c987734234"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos372-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "511cedee57e224a95342eaab56637b5e135bcad0",
+      "size": 575,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/511cedee57e224a95342eaab56637b5e135bcad0"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos372-kernel.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bcdd20adaf8a378b1b6839e1bbc2ffa3ff204fe",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4bcdd20adaf8a378b1b6839e1bbc2ffa3ff204fe"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos672-all-theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8282bf294f2fd2f483c3a79bd60d03bf5281de7",
+      "size": 6157,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a8282bf294f2fd2f483c3a79bd60d03bf5281de7"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos672-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "436f53f3bbba2ba4d4246c3f511891998ddf4ea6",
+      "size": 357,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/436f53f3bbba2ba4d4246c3f511891998ddf4ea6"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos672-green.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec0d9330253b8859b7f1e0cfdcdcf867b043597e",
+      "size": 2053,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ec0d9330253b8859b7f1e0cfdcdcf867b043597e"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos672-kernel-exit.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "size": 2,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos672-kernel-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "531aa6fddff3d87a4a681ecdae121838a3b74bb3",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/531aa6fddff3d87a4a681ecdae121838a3b74bb3"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos672-target.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e81969d7e584dec6da5a73036c19501b1e50bc2",
+      "size": 89,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4e81969d7e584dec6da5a73036c19501b1e50bc2"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-audit.exit",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "size": 2,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-axioms-types.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8936b4aa9f181e121d6d34d5c8cf8161af6bd50",
+      "size": 24497,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f8936b4aa9f181e121d6d34d5c8cf8161af6bd50"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-build.exit",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "size": 2,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6d7739bdc6b56d364e42e9b6dce41d9f59269ab",
+      "size": 1610,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c6d7739bdc6b56d364e42e9b6dce41d9f59269ab"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34593e2e0c597b9fa16296e7bacc4b142e8db680",
+      "size": 578,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/34593e2e0c597b9fa16296e7bacc4b142e8db680"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-kernel.exit",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "size": 2,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-kernel.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9897b3fda7c71c726164b39a48cad4b26cc3d05",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e9897b3fda7c71c726164b39a48cad4b26cc3d05"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-target.exit",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "size": 2,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos711-target.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e93f715bea6f411709e8002514f8b890a45faa43",
+      "size": 89,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e93f715bea6f411709e8002514f8b890a45faa43"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos727_273-audit.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2463bed066d53c62fc83417cf31628669a48f488",
+      "size": 14808,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2463bed066d53c62fc83417cf31628669a48f488"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos727_273-exact-checks.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6945d7a754434f3a3065310f9dc90c7aeda9c766",
+      "size": 1056,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6945d7a754434f3a3065310f9dc90c7aeda9c766"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos727_273-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3ce1ee17380c15968aae1e4a97ab65a0cb5cc25",
+      "size": 1471,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e3ce1ee17380c15968aae1e4a97ab65a0cb5cc25"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos727_273-green.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6945d7a754434f3a3065310f9dc90c7aeda9c766",
+      "size": 1056,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6945d7a754434f3a3065310f9dc90c7aeda9c766"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos727_273-kernel-replay.exit",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "size": 2,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos727_273-kernel-replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09e5bbfcbc9cb713ba5125c84659babf0152b3d3",
+      "size": 35,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/09e5bbfcbc9cb713ba5125c84659babf0152b3d3"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos939-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00bbc92466e3b30abb924cd0f5306b2169a6b980",
+      "size": 2069,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/00bbc92466e3b30abb924cd0f5306b2169a6b980"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos939-final-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ac6e54ed35a4a2407a809a712a011ee0efa330f",
+      "size": 205,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4ac6e54ed35a4a2407a809a712a011ee0efa330f"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos939-green.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55e55178b1f93682284cdb1c27586e2d6d4418e4",
+      "size": 291,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/55e55178b1f93682284cdb1c27586e2d6d4418e4"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/Erdos939-kernel.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfdfb615023bb89ca869b36d6193278cbf6006a3",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/bfdfb615023bb89ca869b36d6193278cbf6006a3"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/logs/lake-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af6cca0306bc4e21b55809ed6756a20c72e31892",
+      "size": 35129,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/af6cca0306bc4e21b55809ed6756a20c72e31892"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/source-hashes-before.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd1244da3faef046efe7c5989b8dc2b8f49d008a",
+      "size": 799,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fd1244da3faef046efe7c5989b8dc2b8f49d008a"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/stable-modules.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5db304108138c5fd1ce5affa96fb2cf739f5544a",
+      "size": 2847,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5db304108138c5fd1ce5affa96fb2cf739f5544a"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/target-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "897dfd52f9c2fa4a3ccaa9d08a22ec79e590c5c6",
+      "size": 1610,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/897dfd52f9c2fa4a3ccaa9d08a22ec79e590c5c6"
+    },
+    {
+      "path": "verification/2026-10-19-repairs/targets.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2277d1dc74cb0877bd10368b93212df7a4cac0a7",
+      "size": 4409,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/2277d1dc74cb0877bd10368b93212df7a4cac0a7"
+    },
+    {
+      "path": "verification/2026-10-19",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd38336b35e83570a24b84f94092f745a8a98b02",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/bd38336b35e83570a24b84f94092f745a8a98b02"
+    },
+    {
+      "path": "verification/2026-10-19/Bridge348.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a60d0814a5dccdde55b727b5b85acf9dc7e97bfa",
+      "size": 1052,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a60d0814a5dccdde55b727b5b85acf9dc7e97bfa"
+    },
+    {
+      "path": "verification/2026-10-19/Bridge365.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d79caf9147142716a4216f27fb0b7573245076a5",
+      "size": 819,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d79caf9147142716a4216f27fb0b7573245076a5"
+    },
+    {
+      "path": "verification/2026-10-19/CORRECTIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f17b9bd6514c9f5e270ad69c4319ff6a5bedb8c8",
+      "size": 15037,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f17b9bd6514c9f5e270ad69c4319ff6a5bedb8c8"
+    },
+    {
+      "path": "verification/2026-10-19/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4713b9a6d88aa2782f08c2e62eedf12045a88cf0",
+      "size": 3409,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4713b9a6d88aa2782f08c2e62eedf12045a88cf0"
+    },
+    {
+      "path": "verification/2026-10-19/SCOPE_RECHECK.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be32824b80ee4f28814aa5f2ceaa0a3cc6a66a01",
+      "size": 2707,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/be32824b80ee4f28814aa5f2ceaa0a3cc6a66a01"
+    },
+    {
+      "path": "verification/2026-10-19/bridge-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c11680ea982ee7b1ed166eb3436a34288e54fe46",
+      "size": 240,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c11680ea982ee7b1ed166eb3436a34288e54fe46"
+    },
+    {
+      "path": "verification/2026-10-19/build-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0859fb696447097c39cd27b211de9c8196d0cfdf",
+      "size": 16105,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0859fb696447097c39cd27b211de9c8196d0cfdf"
+    },
+    {
+      "path": "verification/2026-10-19/corrected-targets.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6227148c65cd7cba816c29afac47d476db179e82",
+      "size": 23317,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6227148c65cd7cba816c29afac47d476db179e82"
+    },
+    {
+      "path": "verification/2026-10-19/correction-checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ecf6cdf411cd28458132edb216dc2c95f74aa9d",
+      "size": 4069,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9ecf6cdf411cd28458132edb216dc2c95f74aa9d"
+    },
+    {
+      "path": "verification/2026-10-19/deep-check-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cd676329e6bd876ccf86207b6c566aa19e7b774",
+      "size": 15760,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1cd676329e6bd876ccf86207b6c566aa19e7b774"
+    },
+    {
+      "path": "verification/2026-10-19/lake-build-fixed.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c93d315bed30e68261059c8fdc96aa703eaa500d",
+      "size": 171,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c93d315bed30e68261059c8fdc96aa703eaa500d"
+    },
+    {
+      "path": "verification/2026-10-19/lake-build.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6944f7427fff28c2a158221a91f8a8dce091be2b",
+      "size": 53,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6944f7427fff28c2a158221a91f8a8dce091be2b"
+    },
+    {
+      "path": "verification/2026-10-19/logs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "379fe94c37170e46d63de038b631e586b5743849",
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/trees/379fe94c37170e46d63de038b631e586b5743849"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Basic-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38c4125c96f0968af38fe970b51b609f4d0b5156",
+      "size": 57,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/38c4125c96f0968af38fe970b51b609f4d0b5156"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Basic-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d80a669fcf94a5f91dc0f5662ab89e87e3531d4",
+      "size": 28,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4d80a669fcf94a5f91dc0f5662ab89e87e3531d4"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Basic.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1cb55fdcb9c1c3d2bddfec58f6733602dca3eb6",
+      "size": 44,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b1cb55fdcb9c1c3d2bddfec58f6733602dca3eb6"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Bridge348.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcd1edb6f8b6be1c0458e19d71fd2f6456adff3c",
+      "size": 112,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fcd1edb6f8b6be1c0458e19d71fd2f6456adff3c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Bridge365.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0897530d983499f2c6173d2c2e0ed157fb615c3",
+      "size": 103,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b0897530d983499f2c6173d2c2e0ed157fb615c3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos124-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e319d8b214ae951b612a91e1339af099d3ab8a2b",
+      "size": 14665,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e319d8b214ae951b612a91e1339af099d3ab8a2b"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos124-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61638e13673918a8182f4eee3b156d7d2d7fdc5c",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/61638e13673918a8182f4eee3b156d7d2d7fdc5c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos124.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cbc03baf0311a3c8257d338fe58bd44c95dfea5",
+      "size": 1056,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5cbc03baf0311a3c8257d338fe58bd44c95dfea5"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos131-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12eabdf294ee7954c32e3a2bd93c7a268dd8df8f",
+      "size": 11267,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/12eabdf294ee7954c32e3a2bd93c7a268dd8df8f"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos131-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d9073c53055498b45dfd9c904d6379f5474cdfe",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/6d9073c53055498b45dfd9c904d6379f5474cdfe"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos131.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bbc8c4562f9dfafbf7ce4f1268b7f45d5d325a2",
+      "size": 982,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5bbc8c4562f9dfafbf7ce4f1268b7f45d5d325a2"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos216-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b3d0754abf39d4a8347f0930afadd3c738548c8",
+      "size": 11141,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7b3d0754abf39d4a8347f0930afadd3c738548c8"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos216-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9aa8a83eba544988e924b4e0990f8358c15d3c9a",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9aa8a83eba544988e924b4e0990f8358c15d3c9a"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos216.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d34fac6cb0c0dec18ff42311692d3d7ae5e23719",
+      "size": 659,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d34fac6cb0c0dec18ff42311692d3d7ae5e23719"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos238-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10e9c640755921115133903fa35c3a897c939290",
+      "size": 6563,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/10e9c640755921115133903fa35c3a897c939290"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos238-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab68cd5e4d5b6c172745bc26ac6eb3f6c59fc04",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5ab68cd5e4d5b6c172745bc26ac6eb3f6c59fc04"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos238.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1c1aee6c7d81bec93ea5594ab3f0ed13280162d",
+      "size": 478,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d1c1aee6c7d81bec93ea5594ab3f0ed13280162d"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos261-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdb313f2e412fe8975d8b809ace27d1e7373f88d",
+      "size": 8495,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fdb313f2e412fe8975d8b809ace27d1e7373f88d"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos261-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac0ba3ea39e3ca7e75db16a411d0f66f233ffbe",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3ac0ba3ea39e3ca7e75db16a411d0f66f233ffbe"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos261.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e52752218d9368a3cf1849e1ced30ae0104bffa6",
+      "size": 414,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e52752218d9368a3cf1849e1ced30ae0104bffa6"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos273-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc0844720f3235d678f81504ce704f7be352f5b",
+      "size": 18592,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/acc0844720f3235d678f81504ce704f7be352f5b"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos273-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8819b14fc3c774952ba2c39666d9634a2f4a4119",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8819b14fc3c774952ba2c39666d9634a2f4a4119"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos273.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3e5cf0e09e05bbb6acd851b14095ecc63a45287",
+      "size": 95,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a3e5cf0e09e05bbb6acd851b14095ecc63a45287"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos287-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74447040f2a69cd42ed79b5f9b23492f3d55a68d",
+      "size": 37729,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/74447040f2a69cd42ed79b5f9b23492f3d55a68d"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos287-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1821b648aeff67f959a592cbd49870f97a7e973e",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1821b648aeff67f959a592cbd49870f97a7e973e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos287.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dac102bd4ac6f99e806c4c759bc79ff5252ee41c",
+      "size": 296,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dac102bd4ac6f99e806c4c759bc79ff5252ee41c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos291_367-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "faa9105757be6400cf85d42d2184b700d4a2691e",
+      "size": 15775,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/faa9105757be6400cf85d42d2184b700d4a2691e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos291_367-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f477938e513f9a2de8d395c8f10c76e8c218563f",
+      "size": 35,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f477938e513f9a2de8d395c8f10c76e8c218563f"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos291_367.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b136b1ab785607b836559648a07fb49b1fb12b8",
+      "size": 731,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8b136b1ab785607b836559648a07fb49b1fb12b8"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos302-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a736bebb335357d5b40044da563c65cca7237b6e",
+      "size": 7815,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a736bebb335357d5b40044da563c65cca7237b6e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos302-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eed630ff04c8bda9e57ee8907e64e3b7d360c6fb",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/eed630ff04c8bda9e57ee8907e64e3b7d360c6fb"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos302.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4489c0aa51c36f4500875fb1c212710af3309d71",
+      "size": 308,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4489c0aa51c36f4500875fb1c212710af3309d71"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos319-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71f3ad2ae2cb17f1df2e4043b33515d01e9d4d28",
+      "size": 6984,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/71f3ad2ae2cb17f1df2e4043b33515d01e9d4d28"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos319-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "093490255f8153c4f4bc12834792e4584efbed72",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/093490255f8153c4f4bc12834792e4584efbed72"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos319.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64d7aea72d9c4449819f5b4fd19a7dbb4e820b26",
+      "size": 568,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/64d7aea72d9c4449819f5b4fd19a7dbb4e820b26"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos338-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92c90b2057e125a50260b7a08f6b48f327ef3a7d",
+      "size": 7799,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/92c90b2057e125a50260b7a08f6b48f327ef3a7d"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos338-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cce2bef5865e3c3d04f1b7406c928e56d6cce28",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/3cce2bef5865e3c3d04f1b7406c928e56d6cce28"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos338.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cce8b97557f17288bef464f15e60f9b26988cc1a",
+      "size": 306,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/cce8b97557f17288bef464f15e60f9b26988cc1a"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos348-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "288cf92250873ad4f4af2161c5a031214d6e1b4c",
+      "size": 126570,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/288cf92250873ad4f4af2161c5a031214d6e1b4c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos348-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "146bcd5ab892a30bac08a6d509149a055aab65ca",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/146bcd5ab892a30bac08a6d509149a055aab65ca"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos348.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6273dd0664235867af1e4827f819d8d5a83d072",
+      "size": 80,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b6273dd0664235867af1e4827f819d8d5a83d072"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos364_366-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "160d72260070cc8d65e37176d040c1a68e1587e2",
+      "size": 6049,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/160d72260070cc8d65e37176d040c1a68e1587e2"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos364_366-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc380bbc560d4d8650b385eb1f0ea16f171ee296",
+      "size": 35,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/fc380bbc560d4d8650b385eb1f0ea16f171ee296"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos364_366.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1217c716944ac8c9c1876a0000d24a085c5f63c",
+      "size": 783,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a1217c716944ac8c9c1876a0000d24a085c5f63c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos365-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cda26d2951dd93ffc7a16428cba7bfe4455b3d2",
+      "size": 5631,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8cda26d2951dd93ffc7a16428cba7bfe4455b3d2"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos365-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "465a64f4fffb9a3ec8d3a1d36b623bf13fc3fa7c",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/465a64f4fffb9a3ec8d3a1d36b623bf13fc3fa7c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos365.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9baaf24879e8c3f75effee07044a628b552a908e",
+      "size": 555,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9baaf24879e8c3f75effee07044a628b552a908e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos372-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "304d8dadc135cca3960782eacf58ab7fc5ab2bd8",
+      "size": 12399,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/304d8dadc135cca3960782eacf58ab7fc5ab2bd8"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos372-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bcdd20adaf8a378b1b6839e1bbc2ffa3ff204fe",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4bcdd20adaf8a378b1b6839e1bbc2ffa3ff204fe"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos372.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fa37bc5b0b449bc2338fcb1817785a25ec06ad0",
+      "size": 496,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4fa37bc5b0b449bc2338fcb1817785a25ec06ad0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos413-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a678d213fdfb1e9eb1cee2503fed8f0c8a69c37",
+      "size": 6851,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4a678d213fdfb1e9eb1cee2503fed8f0c8a69c37"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos413-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39db025851875a9b523cd5970e03347c69a78cbc",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/39db025851875a9b523cd5970e03347c69a78cbc"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos413.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b594daf265ad58fa2021545aac67129b81b2e9f",
+      "size": 787,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0b594daf265ad58fa2021545aac67129b81b2e9f"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos44-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8642b9e40eab778b45625e65cc87e4c574a1e376",
+      "size": 20518,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8642b9e40eab778b45625e65cc87e4c574a1e376"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos44-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dadeabd8bae5bd169f53ee12620148d8c7eafc68",
+      "size": 30,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/dadeabd8bae5bd169f53ee12620148d8c7eafc68"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos44.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8691bef09ae92999a36956be9ebfbaa531e86cfd",
+      "size": 653,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8691bef09ae92999a36956be9ebfbaa531e86cfd"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos488-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81931f19d8573ee5869add0b2c810f05171faceb",
+      "size": 19558,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/81931f19d8573ee5869add0b2c810f05171faceb"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos488-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64649325b295faff470db0e25cb389bbf81f8e1d",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/64649325b295faff470db0e25cb389bbf81f8e1d"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos488.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "770b130d50648f6ce6dfe635d8bbb86060db7d52",
+      "size": 550,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/770b130d50648f6ce6dfe635d8bbb86060db7d52"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos503-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5177574b6e95f3fb0acfac75e56b14270989b986",
+      "size": 16577,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5177574b6e95f3fb0acfac75e56b14270989b986"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos503-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f75f5e859f5f71d94a7bd504cb6d2cac85c34fe3",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f75f5e859f5f71d94a7bd504cb6d2cac85c34fe3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos503.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3c596365eea8e966598a108ff047298eb55bee1",
+      "size": 670,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c3c596365eea8e966598a108ff047298eb55bee1"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos575-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94d4c26ee67966d015cd354f690f36be0fa9e665",
+      "size": 4917,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/94d4c26ee67966d015cd354f690f36be0fa9e665"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos575-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "850f20cd8cb7c38a23d016295641595a8f45f177",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/850f20cd8cb7c38a23d016295641595a8f45f177"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos575.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0834a15218806a72ad12edba8905046774b8f25e",
+      "size": 614,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0834a15218806a72ad12edba8905046774b8f25e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos602-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9510d66fd62edb5af86407d9adef33c3043eff54",
+      "size": 7535,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9510d66fd62edb5af86407d9adef33c3043eff54"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos602-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea977ca160a7c0060f99287a67a75da5103959e0",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ea977ca160a7c0060f99287a67a75da5103959e0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos602.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af2f1f70adaaf5fbf2b65e12542763f7f65556f2",
+      "size": 685,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/af2f1f70adaaf5fbf2b65e12542763f7f65556f2"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos657-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb08148d37a504937e83d47cb8f3ec81c025aa42",
+      "size": 6642,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/cb08148d37a504937e83d47cb8f3ec81c025aa42"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos657-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b3ba01eba1ee0492c48df85043e328859d67d07",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1b3ba01eba1ee0492c48df85043e328859d67d07"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos657.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ec5b3f575301b9a0bbf4d142d1ac6470f8f795",
+      "size": 406,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/88ec5b3f575301b9a0bbf4d142d1ac6470f8f795"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos670-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce17b90d3b96318ce41cf02ba4032b77d482dd4c",
+      "size": 13294,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ce17b90d3b96318ce41cf02ba4032b77d482dd4c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos670-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4e84fc7d4b4c680d12356a1f9f040c386d28760",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a4e84fc7d4b4c680d12356a1f9f040c386d28760"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos670.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c42fdfbb4315fecc30e8e33bef31f03d000238bc",
+      "size": 307,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c42fdfbb4315fecc30e8e33bef31f03d000238bc"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos672-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99538f6bd4fba63080e0f005bd473ce76a24dea1",
+      "size": 8334,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/99538f6bd4fba63080e0f005bd473ce76a24dea1"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos672-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "531aa6fddff3d87a4a681ecdae121838a3b74bb3",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/531aa6fddff3d87a4a681ecdae121838a3b74bb3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos672.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b208002f21c1be2e2e9ce679ed748238ea70052",
+      "size": 915,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7b208002f21c1be2e2e9ce679ed748238ea70052"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos699-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48d622e945afe14c5ed1831b88e0fd3650d69928",
+      "size": 7282,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/48d622e945afe14c5ed1831b88e0fd3650d69928"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos699-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36a8d74e6425c5cbe8f6a2cc5ab82fca69a38be4",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/36a8d74e6425c5cbe8f6a2cc5ab82fca69a38be4"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos699.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "408e0cc2740714cb884c3a60b4f9ceab63b31087",
+      "size": 700,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/408e0cc2740714cb884c3a60b4f9ceab63b31087"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos711-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc6eec9bb0ec8658b1d0bcc228285cbf3e5c927",
+      "size": 6301,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/acc6eec9bb0ec8658b1d0bcc228285cbf3e5c927"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos711-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9897b3fda7c71c726164b39a48cad4b26cc3d05",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e9897b3fda7c71c726164b39a48cad4b26cc3d05"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos711.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50a57e6ee108c8d108c4b409182602f135bc98d0",
+      "size": 577,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/50a57e6ee108c8d108c4b409182602f135bc98d0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos727_273-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e3aa240cbefbdcb7f156466832c21ebc2468bb0",
+      "size": 53382,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0e3aa240cbefbdcb7f156466832c21ebc2468bb0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos727_273-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09e5bbfcbc9cb713ba5125c84659babf0152b3d3",
+      "size": 35,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/09e5bbfcbc9cb713ba5125c84659babf0152b3d3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos727_273.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f66423c51129974e75f155d50f1a9d4f0cfae475",
+      "size": 561,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f66423c51129974e75f155d50f1a9d4f0cfae475"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos80_596_668-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a03c2ee3355aa5d21eb73c4420a020aac754e323",
+      "size": 40722,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a03c2ee3355aa5d21eb73c4420a020aac754e323"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos80_596_668-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09a5ce3abc6c24579101670400a876cc3d4eb994",
+      "size": 38,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/09a5ce3abc6c24579101670400a876cc3d4eb994"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos80_596_668.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0964a614b58f037ab12228a9092e2bb928e24856",
+      "size": 585,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0964a614b58f037ab12228a9092e2bb928e24856"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos835-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08c87ae5f3c47567051e8a1293cf548c77a0deea",
+      "size": 40898,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/08c87ae5f3c47567051e8a1293cf548c77a0deea"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos835-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e31685ea82a7921f5f3b228b400005d7440bd72e",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e31685ea82a7921f5f3b228b400005d7440bd72e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos835.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "817686b42c39f838c594b8a6cf75c0780c39a22e",
+      "size": 1077,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/817686b42c39f838c594b8a6cf75c0780c39a22e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos885-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6c68a71b4f04a8221a80f0ebfba4baf40762757",
+      "size": 4202,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/c6c68a71b4f04a8221a80f0ebfba4baf40762757"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos885-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97fb94e8f240be0cafd61c0fb8f999e30bf02a4f",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/97fb94e8f240be0cafd61c0fb8f999e30bf02a4f"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos885.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9efd47fd63d81b4b11b08d6a1b877466b7d2337",
+      "size": 288,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f9efd47fd63d81b4b11b08d6a1b877466b7d2337"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos939-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92814c624afc65127710ae2c4d02d125bccbe5da",
+      "size": 27377,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/92814c624afc65127710ae2c4d02d125bccbe5da"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos939-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfdfb615023bb89ca869b36d6193278cbf6006a3",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/bfdfb615023bb89ca869b36d6193278cbf6006a3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos939.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29584dc625d303542dc907a8f636b9c6075835cb",
+      "size": 953,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/29584dc625d303542dc907a8f636b9c6075835cb"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos940-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef87d951b749639c8a4e6b47f9729d4cd3cd614b",
+      "size": 14892,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ef87d951b749639c8a4e6b47f9729d4cd3cd614b"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos940-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c457f29ed00a7d9494136279ad62c93a89a3bf0",
+      "size": 31,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5c457f29ed00a7d9494136279ad62c93a89a3bf0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/Erdos940.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed447f9c8741d3512ee848422d3958fa57cf8972",
+      "size": 196,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ed447f9c8741d3512ee848422d3958fa57cf8972"
+    },
+    {
+      "path": "verification/2026-10-19/logs/ErdosGraph-all_theorems.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54e48846d6b66a4349283046a1e617d7d8eb9932",
+      "size": 137123,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/54e48846d6b66a4349283046a1e617d7d8eb9932"
+    },
+    {
+      "path": "verification/2026-10-19/logs/ErdosGraph-kernel_replay.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b1ebaa02546ce8f5bd5cf42ab4150b250c179c0",
+      "size": 33,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8b1ebaa02546ce8f5bd5cf42ab4150b250c179c0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/ErdosGraph.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d296f5d1b3db1f093f1e4ec5aba493653d10c1ec",
+      "size": 586,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d296f5d1b3db1f093f1e4ec5aba493653d10c1ec"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5076-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba172411a1bc094588f6833b0c3aca928d821755",
+      "size": 5557,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ba172411a1bc094588f6833b0c3aca928d821755"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5077-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5399123bb331c9950d3b16a53516e6a45c21bd4f",
+      "size": 35500,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5399123bb331c9950d3b16a53516e6a45c21bd4f"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5078-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08705753b0b650f0245a60126bbaaa8d487d88a3",
+      "size": 9411,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/08705753b0b650f0245a60126bbaaa8d487d88a3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5079-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23e4d7e9d7f321a63af29c0638c72c140899d381",
+      "size": 1741,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/23e4d7e9d7f321a63af29c0638c72c140899d381"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5080-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7676086648130df9698a87b125749b0d1b3897a0",
+      "size": 7633,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7676086648130df9698a87b125749b0d1b3897a0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5081-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef06da0194c018969618eb25fb214c630565bc74",
+      "size": 53369,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ef06da0194c018969618eb25fb214c630565bc74"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5082-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7d37c411a16bdee445855a68a26cad7a8a1b86c",
+      "size": 77651,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b7d37c411a16bdee445855a68a26cad7a8a1b86c"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5083-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74c195ef734c1a3aa60053ddc0ea2979ae2bd244",
+      "size": 94565,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/74c195ef734c1a3aa60053ddc0ea2979ae2bd244"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5084-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e57931ee5fb8a867d285317d4b3d6a1102beb92d",
+      "size": 1235,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e57931ee5fb8a867d285317d4b3d6a1102beb92d"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5085-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4a89529f9aaa6d8ab4a59d351024f8eb56d8da0",
+      "size": 90616,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b4a89529f9aaa6d8ab4a59d351024f8eb56d8da0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5086-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08d3b9af261c6adb3a66e8820413af5e67271581",
+      "size": 23601,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/08d3b9af261c6adb3a66e8820413af5e67271581"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5087-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdaa945d8f7303a267a756b8fdb42d7ca11e3608",
+      "size": 230300,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/bdaa945d8f7303a267a756b8fdb42d7ca11e3608"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5088-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d08a0552cd65414c1505817af219e10c3e9253",
+      "size": 121223,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/82d08a0552cd65414c1505817af219e10c3e9253"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5089-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6fa024c0a6bc88d58f9ab0b373ad140b6b161de",
+      "size": 17808,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e6fa024c0a6bc88d58f9ab0b373ad140b6b161de"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5090-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74c064724c08c3f6711fc7d1bee10eb3ad94e26b",
+      "size": 2223,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/74c064724c08c3f6711fc7d1bee10eb3ad94e26b"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5091-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd8ffc8cbf3abf631f4f513948440d38a87f1a45",
+      "size": 25187,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/bd8ffc8cbf3abf631f4f513948440d38a87f1a45"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5092-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8d80c3cf96ad1452c0a36ed9ea539a24ab28336",
+      "size": 114422,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/f8d80c3cf96ad1452c0a36ed9ea539a24ab28336"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5093-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254c58e175294011a45ba00430500def79f5fbc6",
+      "size": 927,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/254c58e175294011a45ba00430500def79f5fbc6"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5094-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5014678c9c0726704eb674cb0aa36e62d5db84ab",
+      "size": 1672,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/5014678c9c0726704eb674cb0aa36e62d5db84ab"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5095-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d75681c1c5d145b11fff681eb1d958e2784f26d9",
+      "size": 41517,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d75681c1c5d145b11fff681eb1d958e2784f26d9"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5096-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4f2a9eade91c29551c4958e75f49a9e37a041ae",
+      "size": 4340,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/a4f2a9eade91c29551c4958e75f49a9e37a041ae"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5097-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a941597492bbfa3d2fb4425c1aaf8df88f526c5",
+      "size": 1741,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4a941597492bbfa3d2fb4425c1aaf8df88f526c5"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5098-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ce31fb5793fd47b000853a72e1485d9b9ee12ee",
+      "size": 785,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9ce31fb5793fd47b000853a72e1485d9b9ee12ee"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5099-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a1486203c69d788e663c420b9267b0e13041134",
+      "size": 20898,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1a1486203c69d788e663c420b9267b0e13041134"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5100-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a055a1715c9466e53241bddd27414cb5994b0bf",
+      "size": 480,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/1a055a1715c9466e53241bddd27414cb5994b0bf"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5101-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7a30b21d4907da63deb8c3358ad1153cb3babd0",
+      "size": 6819,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b7a30b21d4907da63deb8c3358ad1153cb3babd0"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5102-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de9523064302b1acbf5585eb9a31296c31ff8de8",
+      "size": 1679,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/de9523064302b1acbf5585eb9a31296c31ff8de8"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5103-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "327b121c60d347308f4e256dffd3faaccf3e039e",
+      "size": 1270,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/327b121c60d347308f4e256dffd3faaccf3e039e"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5104-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d36b08cfb5dea78cf895314ece3d520108e22eab",
+      "size": 89479,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/d36b08cfb5dea78cf895314ece3d520108e22eab"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5105-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e657d3d7f07109d86ec5a0b656b8aa1443d68ed2",
+      "size": 255443,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/e657d3d7f07109d86ec5a0b656b8aa1443d68ed2"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5106-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4907721349f4695b784f7b86847d86872728e8f6",
+      "size": 4974,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/4907721349f4695b784f7b86847d86872728e8f6"
+    },
+    {
+      "path": "verification/2026-10-19/logs/PR5107-targets.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c8a787f692fd9ecfeeb97e71f84d7fa9bfa1d80",
+      "size": 730,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9c8a787f692fd9ecfeeb97e71f84d7fa9bfa1d80"
+    },
+    {
+      "path": "verification/2026-10-19/logs/lake-build-fixed-isolated.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0614ec87e2a060ebaf2c1ab0204bbc16c26444a3",
+      "size": 28449,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/0614ec87e2a060ebaf2c1ab0204bbc16c26444a3"
+    },
+    {
+      "path": "verification/2026-10-19/logs/lake-build-fixed.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cacade81737e4938a9a97c15959121b879eb1eb",
+      "size": 28552,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/7cacade81737e4938a9a97c15959121b879eb1eb"
+    },
+    {
+      "path": "verification/2026-10-19/logs/lake-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c5e748fff7b7efd16ade873ed5fac6d3522b46f",
+      "size": 28677,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/8c5e748fff7b7efd16ade873ed5fac6d3522b46f"
+    },
+    {
+      "path": "verification/2026-10-19/logs/lake-root-diagnostic.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe3fcbc76414080ed72fc466c94944d766d4860",
+      "size": 305,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/cfe3fcbc76414080ed72fc466c94944d766d4860"
+    },
+    {
+      "path": "verification/2026-10-19/logs/portable-check-script.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9baaf24879e8c3f75effee07044a628b552a908e",
+      "size": 555,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/9baaf24879e8c3f75effee07044a628b552a908e"
+    },
+    {
+      "path": "verification/2026-10-19/portable-script-check.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae9f80feb84ff2a6b2d02fc41e7753fc2b0ffcc7",
+      "size": 90,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/ae9f80feb84ff2a6b2d02fc41e7753fc2b0ffcc7"
+    },
+    {
+      "path": "verification/2026-10-19/pr-target-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b35554d694f1e7810117be734aa3b019751afdd0",
+      "size": 20921,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/b35554d694f1e7810117be734aa3b019751afdd0"
+    },
+    {
+      "path": "verification/2026-10-19/selected-project-check.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77415efc51a57c55a825b6f6328bd1a5f299b844",
+      "size": 227,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/77415efc51a57c55a825b6f6328bd1a5f299b844"
+    },
+    {
+      "path": "verification/2026-10-19/summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "521fae3c4f02c9d57fa2944523b9b18b2d15e27c",
+      "size": 410,
+      "url": "https://api.github.com/repos/xccElephant/justin-sun-prize-lean/git/blobs/521fae3c4f02c9d57fa2944523b9b18b2d15e27c"
+    }
+  ],
+  "truncated": false
+}

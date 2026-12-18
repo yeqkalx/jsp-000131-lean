@@ -1,0 +1,101 @@
+{
+  "sha": "aed32fe1e1c16954c178fa384f08855624f92984",
+  "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/trees/aed32fe1e1c16954c178fa384f08855624f92984",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a39c88fb0480aa6f95dca38b87e53a5e39f9e40",
+      "size": 45,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/4a39c88fb0480aa6f95dca38b87e53a5e39f9e40"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3381678ca57ac3ca35b8197c23f87ae61de98cc",
+      "size": 78,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/c3381678ca57ac3ca35b8197c23f87ae61de98cc"
+    },
+    {
+      "path": "AUTHORS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b16004d3d24e61bfa282c805e95b19687eabf39a",
+      "size": 1104,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/b16004d3d24e61bfa282c805e95b19687eabf39a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69f95e0c020bd7947284dea8c726e5ee121e472a",
+      "size": 2241,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/69f95e0c020bd7947284dea8c726e5ee121e472a"
+    },
+    {
+      "path": "Scope.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3cf0317e7b5512c254787c92287fcc5cb07c375",
+      "size": 4020,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/a3cf0317e7b5512c254787c92287fcc5cb07c375"
+    },
+    {
+      "path": "checks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8dc4d33086f040a690ebe1a3eb01562b6053862c",
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/trees/8dc4d33086f040a690ebe1a3eb01562b6053862c"
+    },
+    {
+      "path": "checks/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a13d27836d447cbee2bdcdf5c63288c89b41a29e",
+      "size": 794,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/a13d27836d447cbee2bdcdf5c63288c89b41a29e"
+    },
+    {
+      "path": "checks/compare.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "476637f9b23dbbe6e1dbb2d6f53e2ccfa708aaa1",
+      "size": 2293,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/476637f9b23dbbe6e1dbb2d6f53e2ccfa708aaa1"
+    },
+    {
+      "path": "checks/finite.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e9a079a0638b0996afbb12a42b683784bced4ab",
+      "size": 8811,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/1e9a079a0638b0996afbb12a42b683784bced4ab"
+    },
+    {
+      "path": "paper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7a63b71a926b0c54e15ef82a8d5cc8612bb9929c",
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/trees/7a63b71a926b0c54e15ef82a8d5cc8612bb9929c"
+    },
+    {
+      "path": "paper/Powers.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe7ea7875f6c89c0bc76efb3f6f4ebf0ea004ea6",
+      "size": 583865,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/fe7ea7875f6c89c0bc76efb3f6f4ebf0ea004ea6"
+    },
+    {
+      "path": "paper/Powers.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "306100758e4dbe0ec5456276c759e00daf902afa",
+      "size": 318527,
+      "url": "https://api.github.com/repos/Ghuffy1/erdos-124/git/blobs/306100758e4dbe0ec5456276c759e00daf902afa"
+    }
+  ],
+  "truncated": false
+}
