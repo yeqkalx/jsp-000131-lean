@@ -208,13 +208,17 @@ lemma labelSubsetSums_subset_sumset {D : Finset ℕ} {k W : ℕ}
 
 /-! ## The main combinatorial theorem -/
 
-/-- **Core to main**: the analytic core implies eventual coverage. -/
-theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
+/-- The propagation argument with explicit `Y, E`: if the prefix is good at `Y`
+and the margin condition holds from `Y` on, then every `n ≥ E` is represented. -/
+theorem mem_sumset_of_prefix {D : Finset ℕ} {k : ℕ} {Y E : ℕ}
     (hD3 : ∀ d ∈ D, 3 ≤ d) (hDne : D.Nonempty)
-    (hcore : AnalyticCore D k) :
-    ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+    (hY : 2 ≤ Y)
+    (hgoodY : IsGood E (labelsBelow D k Y))
+    (hmargin : ∀ W, Y ≤ W →
+      (∃ p : ℕ × ℕ, p.1 ∈ D ∧ k ≤ p.2 ∧ p.1 ^ p.2 = W) →
+      W + 2 * E ≤ capacity D k W + 1) :
+    ∀ n, E ≤ n → n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
   have hD2 : ∀ d ∈ D, 2 ≤ d := fun d hd => le_trans (by omega) (hD3 d hd)
-  obtain ⟨Y, E, hY, hgoodY, hmargin⟩ := hcore
   have hAll : ∀ n : ℕ, IsGood E (labelsBelow D k (Y + n)) := by
     intro n
     induction n with
@@ -234,8 +238,7 @@ theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
           have hm : Y + n + 2 * E ≤ capacity D k (Y + n) + 1 :=
             hmargin (Y + n) hWY ⟨p, hpD, hpk, hpw⟩
           exact isGood_union_newLabels hD3 hW2 ih hm
-  rw [Filter.eventually_atTop]
-  refine ⟨E, fun n hn => ?_⟩
+  intro n hn
   obtain ⟨W0, hW0⟩ := capacity_unbounded (D := D) (k := k) hDne hD2 (n + E)
   let W := max W0 Y
   have hYW : Y ≤ W := le_max_right W0 Y
@@ -248,6 +251,15 @@ theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
     exact hgm
   have hmem : n ∈ labelSubsetSums (labelsBelow D k W) := hgoodW n hn hcapW
   exact labelSubsetSums_subset_sumset (D := D) (k := k) (W := W) (subset_refl _) hmem
+
+/-- **Core to main**: the analytic core implies eventual coverage. -/
+theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
+    (hD3 : ∀ d ∈ D, 3 ≤ d) (hDne : D.Nonempty)
+    (hcore : AnalyticCore D k) :
+    ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+  obtain ⟨Y, E, hY, hgoodY, hmargin⟩ := hcore
+  rw [Filter.eventually_atTop]
+  exact ⟨E, mem_sumset_of_prefix hD3 hDne hY hgoodY hmargin⟩
 
 /-- The main theorem in the exact shape of `Erdos124.erdos124_ne_zero`, with the
 single isolated hypothesis `AnalyticCore D k`.  This is the complete deterministic

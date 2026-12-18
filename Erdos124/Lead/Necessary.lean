@@ -1,4 +1,5 @@
 import Erdos124.Lead.Converse
+import Erdos124.Lead.ZeroCase
 
 /-!
 # The gcd obstruction (necessity of `D.gcd id = 1`)
@@ -99,5 +100,11 @@ theorem necessary_conditions {D : Finset ℕ} {k : ℕ}
     (h : ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k) :
     1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ ∧ D.gcd id = 1 :=
   ⟨sigma_ge_one_of_eventually hD3 h, gcd_eq_one_of_eventually hD3 hk h⟩
+
+/-- Complete characterization of the zero-cutoff case. -/
+theorem zero_iff {D : Finset ℕ} (hD3 : ∀ d ∈ D, 3 ≤ d) :
+    (∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d 0) ↔
+      1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ :=
+  ⟨converse hD3, fun h => erdos124_zero hD3 h⟩
 
 end Erdos124.Lead

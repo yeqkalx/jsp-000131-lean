@@ -241,4 +241,26 @@ theorem erdos124_zero {D : Finset ℕ}
     norm_num at hσ
   exact eventually_of_analyticCore hD3 hne (analyticCore_zero hD3 hσ)
 
+/-- **Erdős 124, zero cutoff, every integer**: the greedy interval argument in fact
+represents every natural number, not merely all sufficiently large ones. -/
+theorem erdos124_zero_all {D : Finset ℕ}
+    (hD3 : ∀ d ∈ D, 3 ≤ d) (hσ : 1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹) :
+    ∀ n : ℕ, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d 0 := by
+  have hne : D.Nonempty := by
+    by_contra h
+    have hempty : D = ∅ := Finset.not_nonempty_iff_eq_empty.mp h
+    rw [hempty] at hσ
+    norm_num at hσ
+  have hmargin : ∀ W, 2 ≤ W →
+      (∃ p : ℕ × ℕ, p.1 ∈ D ∧ 0 ≤ p.2 ∧ p.1 ^ p.2 = W) →
+      W + 2 * 0 ≤ capacity D 0 W + 1 := by
+    intro W hW _
+    have hW1 : 1 ≤ W := le_trans (by omega) hW
+    have hcap := capacity_zero_lower (D := D) (W := W) hD3 hσ hW1
+    omega
+  have h := mem_sumset_of_prefix (D := D) (k := 0) (Y := 2) (E := 0)
+    hD3 hne le_rfl (isGood_zero_two hD3) hmargin
+  intro n
+  exact h n (Nat.zero_le n)
+
 end Erdos124.Lead

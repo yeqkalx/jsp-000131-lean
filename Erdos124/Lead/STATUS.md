@@ -18,6 +18,8 @@ Names are in `namespace Erdos124.Lead`.
 | Theorem | What it says |
 |---|---|
 | `erdos124_zero` | **Erdős 124 with cutoff `k = 0`**: for finite `D` with all `d ≥ 3` and `∑ d∈D, 1/(d-1) ≥ 1`, every sufficiently large integer is in `∑ d∈D, sumsOfDistinctPowers d 0`. |
+| `erdos124_zero_all` | The same hypotheses give every `n : ℕ`, not just all large ones. |
+| `zero_iff` | The `k = 0` statement holds eventually iff `∑ d∈D, 1/(d-1) ≥ 1` (sufficiency plus `converse`). |
 | `converse` | **Pomerance's necessity**: if all sufficiently large integers are in `∑ d∈D, sumsOfDistinctPowers d 0`, then `∑ d∈D, 1/(d-1) ≥ 1`. |
 | `gcd_eq_one_of_eventually` | For `k ≠ 0`, eventual membership in `∑ d∈D, sumsOfDistinctPowers d k` implies `D.gcd id = 1`. |
 | `sigma_ge_one_of_eventually` | For any `k`, eventual membership in `∑ d∈D, sumsOfDistinctPowers d k` implies `∑ d∈D, 1/(d-1) ≥ 1`. |
@@ -68,6 +70,11 @@ the paper (Sections 2–26).  It is not currently formalized.  Known obstacles:
   estimates, and the strict interior positivity needs the projection theorem
   of Shmerkin (2023) and the CP-distribution projection theorem of Meng Wu
   (2025); neither has a Lean formalization in Mathlib or elsewhere.
+* The special case `ne_zero_three_four_seven` (`{3,4,7}`, `k = 1`) is *also* not
+  available elsewhere: the 1996 BEGL96 proof of this case uses Mignotte–Waldschmidt
+  linear forms in two logarithms plus a finite computation (largest missing integer
+  581 as reported there); the Palomar power-block proof does not cover it
+  because `σ({3,4,7}) = 1` and no block has `2σ(C) ≥ 1` with `σ(E) > 1`.
 * Matveev's theorem and the Evertse–Ferretti / subspace theorem are also used;
   third-party Lean libraries exist but target older toolchains and would need
   porting.
