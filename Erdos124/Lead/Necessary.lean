@@ -1,4 +1,4 @@
-import Erdos124.Lead.Core
+import Erdos124.Lead.Converse
 
 /-!
 # The gcd obstruction (necessity of `D.gcd id = 1`)
@@ -69,5 +69,35 @@ theorem gcd_eq_one_of_eventually {D : Finset ℕ} {k : ℕ}
     exact hiff.mp hdvd
   have := Nat.le_of_dvd (by norm_num) hg1
   omega
+
+/-! ## Necessity of the reciprocal condition for arbitrary cutoff -/
+
+lemma sumsOfDistinctPowers_subset_zero {d k : ℕ} :
+    sumsOfDistinctPowers d k ⊆ sumsOfDistinctPowers d 0 := by
+  rintro x ⟨s, hs, rfl⟩
+  exact ⟨s, fun i hi => le_trans (Nat.zero_le k) (hs i hi), rfl⟩
+
+lemma sumset_subset_zero (D : Finset ℕ) (k : ℕ) :
+    (∑ d ∈ D, sumsOfDistinctPowers d k) ⊆ ∑ d ∈ D, sumsOfDistinctPowers d 0 := by
+  intro n hn
+  rw [Set.mem_finsetSum] at hn ⊢
+  rcases hn with ⟨f, hf, rfl⟩
+  exact ⟨f, fun {d} hd => sumsOfDistinctPowers_subset_zero (hf hd), rfl⟩
+
+/-- The reciprocal condition is necessary for every cutoff. -/
+theorem sigma_ge_one_of_eventually {D : Finset ℕ} {k : ℕ}
+    (hD3 : ∀ d ∈ D, 3 ≤ d)
+    (h : ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k) :
+    1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ := by
+  apply converse hD3
+  filter_upwards [h] with n hn
+  exact sumset_subset_zero D k hn
+
+/-- Both necessary conditions for a positive cutoff. -/
+theorem necessary_conditions {D : Finset ℕ} {k : ℕ}
+    (hD3 : ∀ d ∈ D, 3 ≤ d) (hk : k ≠ 0)
+    (h : ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k) :
+    1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ ∧ D.gcd id = 1 :=
+  ⟨sigma_ge_one_of_eventually hD3 h, gcd_eq_one_of_eventually hD3 hk h⟩
 
 end Erdos124.Lead

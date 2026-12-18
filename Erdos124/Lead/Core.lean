@@ -249,4 +249,21 @@ theorem eventually_of_analyticCore {D : Finset ℕ} {k : ℕ}
   have hmem : n ∈ labelSubsetSums (labelsBelow D k W) := hgoodW n hn hcapW
   exact labelSubsetSums_subset_sumset (D := D) (k := k) (W := W) (subset_refl _) hmem
 
+/-- The main theorem in the exact shape of `Erdos124.erdos124_ne_zero`, with the
+single isolated hypothesis `AnalyticCore D k`.  This is the complete deterministic
+reduction: proving `AnalyticCore` (the content of Sections 2–26 of the paper)
+discharges the main theorem. -/
+theorem erdos124_ne_zero_of_core :
+    ∀ k ≠ 0, ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) →
+      1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ → D.gcd id = 1 →
+      AnalyticCore D k →
+      ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+  intro k _hk D hD3 hσ _hD hcore
+  have hne : D.Nonempty := by
+    by_contra h
+    have hempty : D = ∅ := Finset.not_nonempty_iff_eq_empty.mp h
+    rw [hempty] at hσ
+    norm_num at hσ
+  exact eventually_of_analyticCore hD3 hne hcore
+
 end Erdos124.Lead
