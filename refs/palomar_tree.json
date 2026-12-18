@@ -1,0 +1,140 @@
+{
+  "sha": "0398a964e39e3d42b979b819f67ce02416d027ec",
+  "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/trees/0398a964e39e3d42b979b819f67ce02416d027ec",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b4909f563afdd2ac56bcb87b9540ed870b6b318",
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/trees/2b4909f563afdd2ac56bcb87b9540ed870b6b318"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "13a01420a4674149cffbf5e73b33e2007b3fd6c6",
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/trees/13a01420a4674149cffbf5e73b33e2007b3fd6c6"
+    },
+    {
+      "path": ".github/workflows/palomar-preflight.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbb90b2a4a6cc97e7ba80a56a85609d87f84cea7",
+      "size": 631,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/bbb90b2a4a6cc97e7ba80a56a85609d87f84cea7"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3165a0be9d3976799678ded1e529b205ff4bbbf5",
+      "size": 35,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/3165a0be9d3976799678ded1e529b205ff4bbbf5"
+    },
+    {
+      "path": "Challenge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fb0b1ec4091e1eba01988f1587b3e17b44b7de4",
+      "size": 2064,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/8fb0b1ec4091e1eba01988f1587b3e17b44b7de4"
+    },
+    {
+      "path": "Erdos124ThmAB.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa4d16753eb7e7ca9e391e53bcd36370c69f426b",
+      "size": 75,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/fa4d16753eb7e7ca9e391e53bcd36370c69f426b"
+    },
+    {
+      "path": "Erdos124ThmAB",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4024dea8f6c7b0f40e336493516098ebb73fc25",
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/trees/a4024dea8f6c7b0f40e336493516098ebb73fc25"
+    },
+    {
+      "path": "Erdos124ThmAB/Defs.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f3b519f801d1f196358eec5a7c2ffe1aac9bf9",
+      "size": 307,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/00f3b519f801d1f196358eec5a7c2ffe1aac9bf9"
+    },
+    {
+      "path": "Erdos124ThmAB/Proof.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04a9bae8fec7fd62af0304ce05e7855f8bf1a354",
+      "size": 51972,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/04a9bae8fec7fd62af0304ce05e7855f8bf1a354"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f7877ed07c6349702c4759f21c181aba42e6e81",
+      "size": 1325,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/9f7877ed07c6349702c4759f21c181aba42e6e81"
+    },
+    {
+      "path": "Solution.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb44a4ec031e1f328a2658a72199422797d30714",
+      "size": 1092,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/cb44a4ec031e1f328a2658a72199422797d30714"
+    },
+    {
+      "path": "comparator.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6108924041669f381cdbb02e44126d4182db319",
+      "size": 359,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/d6108924041669f381cdbb02e44126d4182db319"
+    },
+    {
+      "path": "formalization.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcac62feef92454ebcc9c7483bf7e3ec24d8f89e",
+      "size": 5794,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/fcac62feef92454ebcc9c7483bf7e3ec24d8f89e"
+    },
+    {
+      "path": "lake-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17935e6c36f0e792aed5cf5275b86b7c5dc8483a",
+      "size": 3139,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/17935e6c36f0e792aed5cf5275b86b7c5dc8483a"
+    },
+    {
+      "path": "lakefile.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26a32ceaeb8507540d62517592ab648e9ba7e5c9",
+      "size": 357,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/26a32ceaeb8507540d62517592ab648e9ba7e5c9"
+    },
+    {
+      "path": "lean-toolchain",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc704ffe6eefbbe8ec09452a276202748aac923",
+      "size": 29,
+      "url": "https://api.github.com/repos/mnn31/erdos-124-palomar/git/blobs/acc704ffe6eefbbe8ec09452a276202748aac923"
+    }
+  ],
+  "truncated": false
+}

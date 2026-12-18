@@ -23,9 +23,14 @@ Names are in `namespace Erdos124.Lead`.
 | `sigma_ge_one_of_eventually` | For any `k`, eventual membership in `∑ d∈D, sumsOfDistinctPowers d k` implies `∑ d∈D, 1/(d-1) ≥ 1`. |
 | `necessary_conditions` | Both necessary conditions together for `k ≠ 0`. |
 | `eventually_of_analyticCore` | The combinatorial Section 27 argument: the interval/margin statement `AnalyticCore D k` implies eventual coverage. |
+| `ne_zero_of_power_block` | **Solved variant**: if `D = C ⊔ E` with `C` a nonempty block of powers of one `h`, `2 σ(C) ≥ 1`, `σ(E) > 1` and some `c ∈ E` coprime to `h`, then the positive-cutoff conclusion holds for every `k ≠ 0`. |
+| `ne_zero_of_three_mem` | **Solved variant**: if `3 ∈ D`, `σ(D) > 3/2` and `gcd D = 1`, then the positive-cutoff conclusion holds for every `k ≠ 0`. |
 
 The `k = 0` sufficiency is the elementary greedy interval argument from
-`paper/Scope.md`.  `converse`, `Dirichlet`, and `Position` are adapted (with
+`paper/Scope.md`.  The two variants are adapted (with attribution headers) from
+`mnn31/erdos-124-palomar` (Apache-2.0, commit
+`0398a964e39e3d42b979b819f67ce02416d027ec`, whose proof was verified by
+Palomar on Lean v4.35.0-rc2 and the independent `nanoda` kernel).  `converse`, `Dirichlet`, and `Position` are adapted (with
 attribution headers) from `arex1337/formal-conjectures-proofs`
 (Apache-2.0, commit `3b7d581c75fd00e482deabfb20675cf3ccfaf49f`); the final
 section converting it to an arbitrary cutoff `k` is new.

@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 124: one power block plus a part with reciprocal sum above 1"
+  description: >-
+    Erdős Problem 124 (Burr, Erdős, Graham and Li) asks for which finite sets D of integers at
+    least 3 every sufficiently large integer is a sum of distinct powers d^j with d in D and j at
+    least a cutoff k. Write sigma(X) for the sum of 1/(x-1) over x in X. This formalization proves
+    that if D splits as C plus E, where C is a nonempty set of powers of one integer h with
+    2 sigma(C) at least 1, sigma(E) is greater than 1, and some element of E is coprime to h, then
+    for every k other than 0 all sufficiently large integers are such sums. The special case
+    C = {3} covers every D with 3 in D, gcd(D) = 1 and sigma(D) greater than 3/2. The proof follows
+    Graham's gap-filling scheme, with signed representations from Park's theorem on 2-complete
+    partitions and deleted powers chosen at scales found by simultaneous Dirichlet approximation.
+  authors:
+    - "Manan Gupta"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Manan Gupta"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B13", "11A63"]
+
+sources:
+  - title: "Sums of distinct powers from one power block plus a part with reciprocal sum above 1"
+    type: original-proof
+    relationship: other
+    note: >-
+      The two theorems are first presented in this formalization and in the accompanying
+      formal-conjectures pull request (google-deepmind/formal-conjectures#8279). A literature check
+      (Melfi 2001, the Hegyvari papers, and the papers citing Burr, Erdős, Graham and Li 1996)
+      found no earlier statement.
+  - title: "Complete sequences of sets of integer powers"
+    authors:
+      - "S. A. Burr"
+      - "P. Erdős"
+      - "R. L. Graham"
+      - "W. W.-C. Li"
+    type: article
+    location: "Acta Arith. 77 (1996), 133-138"
+    relationship: background
+    note: "Source of the question recorded as Erdős Problem 124."
+  - title: "Complete sequences of polynomial values"
+    authors:
+      - "R. L. Graham"
+    type: article
+    location: "Duke Math. J. 31 (1964), 275-285"
+    relationship: background
+    note: "The gap-filling scheme of Lemmas 4 and 5 is the frame of the proof."
+  - title: "The r-complete partitions"
+    authors:
+      - "S. K. Park"
+    type: article
+    location: "Discrete Math. 183 (1998), 293-297"
+    relationship: background
+    note: "The sufficiency half of Theorem 2.2 is reproved here and gives the signed representations."
+  - title: "Strongly complete sets and a conjecture of Erdős"
+    authors:
+      - "S. Fan"
+    type: preprint
+    id: "arXiv:2607.14071v7"
+    relationship: background
+    note: "Related partition theorems and sparse deletions (Lemma 6.1, Corollary 6.3); they do not cover this family."
+  - title: "Erdős Problem 124"
+    authors:
+      - "T. Bloom"
+    type: web discussion
+    location: "https://www.erdosproblems.com/124"
+    relationship: background
+    note: "Statement of the problem."
+
+related_formalizations:
+  - id: "https://github.com/mnn31/erdos-lean/blob/19a780c7f73c6a3de7f29c552f4c70209c135419/ErdosLean/Erdos124ThmAB.lean"
+    relationship: supersedes
+    note: "The same proof on Lean 4.33.1, importing formal-conjectures; ported here to the module system."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/124.lean"
+    relationship: other
+    note: "The definition sumsOfDistinctPowers and both statements are copied from this file and from PR #8279."
+
+status:
+  scope: >-
+    Formalized: both theorems in Challenge.lean, with the definition sumsOfDistinctPowers copied
+    verbatim from formal-conjectures. Not formalized or claimed: anything about sets D with
+    sigma(D) at most 3/2, and the full characterization asked for in Erdős Problem 124, which
+    remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus"]
+      framework: "Claude Code"
+      tool_setup: >-
+        AI agents proposed the
+        argument and wrote the Lean proof; separate agent referees checked the mathematics and
+        the literature.
+      cost:
+        wall_time: "about two days of agent runs"
+        spend_usd: "subscription-based"
+        hardware: "API-only, plus a local machine for Lean builds"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: >-
+    Manan Gupta selected the problem, directed the work, checked the build and axioms, and is
+    responsible for this submission.
+
+fidelity:
+  divergences: >-
+    None known. The statements are those proposed for formal-conjectures; "sum of distinct
+    powers" is encoded as membership in the pointwise sum of the sets sumsOfDistinctPowers d k.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "none"
+  notes: >-
+    Three independent agent referees (logic, sources, novelty) checked the argument. The
+    formal-conjectures statements were approved by two reviewers on PR #8279.
+
+alignment:
+  namespace: "Erdos124"
+  statements:
+    - source: "Erdős Problem 124, one power block plus a part with sigma above 1"
+      lean: "Erdos124.erdos124.variants.ne_zero_of_power_block"
+      module: "Challenge"
+      status: "proved"
+      note: "Every cutoff k other than 0."
+    - source: "Erdős Problem 124, the case C = {3}"
+      lean: "Erdos124.erdos124.variants.ne_zero_of_three_mem"
+      module: "Challenge"
+      status: "proved"
+      note: "3 in D, gcd(D) = 1 and sigma(D) greater than 3/2."
+
+acknowledgements: "Built on Mathlib. The statements follow the formal-conjectures project."
