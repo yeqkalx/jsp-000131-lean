@@ -1,0 +1,36 @@
+import Erdos124.Paper.Sec27_SmallAux
+
+/-!
+# The covering of the tuples of size `3` with elements at most `20` (chunk `0`)
+
+Every tuple `D ⊆ {3..20}` with `3` elements, `gcd D = 1` and `σ(D) ≥ 1 + 1/1000` whose smallest
+element lies in `{3..18}` contains one of the bases of
+`coverPairs3_0`, paired with the position of the corresponding certificate in `baseList`.
+The check is a `decide`.
+
+No `sorry`, `admit`, custom axiom or `native_decide` is used.
+-/
+
+namespace Erdos124.Paper.Small
+
+open Erdos124
+open Erdos124.Paper
+
+/-- The bases that cover the tuples of size `3`, most useful first, with their index in
+`baseList`. -/
+def coverPairs3_0 : List (ℕ × ℕ) :=
+  [ (56, 1)
+  , (88, 2)
+  ]
+
+set_option maxRecDepth 400000 in
+set_option maxHeartbeats 40000000 in
+/-- Every tuple of size `3` in `{3..20}` with `gcd D = 1` and `σ(D) ≥ 1 + 1/1000` contains one
+of the bases. -/
+lemma small_ok3_0 : ∀ a ∈ (Finset.Icc 3 18 : Finset ℕ),
+    ∀ b ∈ (Finset.Icc (a + 1) 20 : Finset ℕ),
+    ∀ c ∈ (Finset.Icc (b + 1) 20 : Finset ℕ),
+    ({a, b, c} : Finset ℕ).gcd id = 1 → 1001 * L ≤ 1000 * sigI {a, b, c} →
+    ∃ p ∈ coverPairs3_0, p.1 &&& mask {a, b, c} = p.1 := by decide
+
+end Erdos124.Paper.Small

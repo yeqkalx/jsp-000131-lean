@@ -40,6 +40,40 @@ namespace Erdos124
   `σ(E) > 1` and some `c ∈ E` coprime to `h`.
 * `erdos124_ne_zero_of_three_mem` — **unconditional** positive-cutoff theorem for `3 ∈ D`,
   `σ(D) > 3/2`, `gcd D = 1`.
+* `erdos124_ne_zero_of_block_4_8_16` — **unconditional** positive-cutoff theorem for
+  `D ⊇ {4, 8, 16}` with `σ(D \ {4, 8, 16}) > 1` and an odd element outside the block (the block of
+  powers of `2` has `2 σ = 38/35 ≥ 1`).
+* `erdos124_ne_zero_of_block_3_9` — **unconditional** positive-cutoff theorem for
+  `D ⊇ {3, 9}` with `σ(D \ {3, 9}) > 1` and an element outside the block coprime to `3`.
+* `erdos124_ne_zero_of_block_3_27` — the same for the block `{3, 27}` (`2 σ = 14/13 ≥ 1`).
+* `erdos124_ne_zero_of_block_3_9_27` — the same for the block `{3, 9, 27}` (`2 σ = 69/52 ≥ 1`).
+* `Erdos124.Paper.Bases.erdos124_of_bases` — **1512 verified base certificates for `k = 1`** and
+  227 for `k = 2` (`Erdos124/Paper/Sec27_Base*.lean`).  Each certificate is a mask table for a seed
+  interval of subset sums of the labels below a cap `Y ≥ 2²⁴`, checked by `decide`, together with
+  the propagation chain of `Erdos124.interval_propagation`.  Together they prove Erdős 124 for
+  `k = 1` for **every** tuple `D ⊇ D₀` with `σ(D) > 1` and `Y·(σ(D) − 1) ≥ B_D + 2·E − 1`.
+* `Erdos124.Paper.Main.erdos124_k1_of_bases_concrete` — the capacity hypothesis removed: every
+  tuple `D` with `|D| ≤ 10000`, `σ(D) ≥ 1 + 1/1000` and containing one of the 1512 verified bases
+  satisfies Erdős 124 for `k = 1`, and `erdos124_k1_of_345` gives the statement for every
+  `D ⊇ {3, 4, 5}`.  The script `scripts/coverage.py` reports that the supercritical gcd-1 tuples
+  with elements at most `30` are covered: 32860 of the 32860 with at most `6` elements, 219913 of the 219913 with at most `7`
+  elements and 1063364 of the 1063364 with at most `8` elements.
+* `Erdos124.Paper.Small.erdos124_k1_of_small` — the same covering checked **inside Lean**: every
+  tuple `D ⊆ {3..20}` with at most `8` elements, `gcd D = 1` and `σ(D) ≥ 1 + 1/1000` satisfies
+  Erdős 124 for `k = 1`, and `erdos124_k1_of_small_wide` is the same statement for `D ⊆ {3..30}`
+  with at most `5` elements (`Erdos124/Paper/Sec27_Small*.lean`).
+* `Erdos124.Paper.Main.erdos124_k2_of_bases_concrete` — the `k = 2` analogue for the 227 verified
+  `k = 2` bases (tuples with elements at most `21`, at most `1000` elements, `σ(D) ≥ 1 + 1/400`);
+  `scripts/coverage_k2.py` reports 3244 of the 7630 supercritical gcd-1 tuples with elements at most
+  `21` and at most `6` elements.
+* `Erdos124.Paper.Matveev.hsurplus_of_matveev` — **the analytic future-surplus input of §27.3,
+  unconditional**: for every `D` with elements `≥ 3`, nonempty, `gcd D = 1` and `σ(D) ≥ 1`, and
+  every `k`, there are `δ > 0` and `N` with `2 δ 2^N ≥ 1` such that every label `p` of weight at
+  least `2^N` satisfies `8 δ 2^N ≤ prefixCapacity D k M (labelWeight p) − labelWeight p + 1` for
+  all `M ≥ 2^N`.  The input is Matveev's bound for two multiplicatively independent integers
+  (`Erdos124.External.two_log_lower_bound`) together with
+  `Erdos124.Paper.PrimIndep.mulIndep_of_isPrim` (distinct primitive bases are multiplicatively
+  independent).
 
 ## What is not proved here
 
@@ -55,8 +89,16 @@ the gap bound.  For the power-block family the gadgets come from Euler's theorem
 the manuscript `paper/Powers.tex` replaces it by the Fourier/entropy estimates of §§3–21, the
 fractal dimension results of Shmerkin and of Corso–Shmerkin, the CP-distribution projection theorem
 of Meng Wu, Matveev's bounds for linear forms in logarithms, and the transfer-operator certificate
-of Appendix A.  None of these is available in Mathlib.  Note that the statement is listed as
-`category research open` in `google-deepmind/formal-conjectures`.
+of Appendix A.
+
+One of those analytic inputs is now formalised: the two-fixed-integer logarithmic-form bound is
+`Erdos124.External.two_log_lower_bound` (from the vendored Matveev library under `External/`), and
+`Erdos124.Paper.Matveev.hsurplus_of_matveev` derives from it, with no additional hypothesis, the
+**future-surplus hypothesis of §27.3 for every valid `D`** — the estimate
+`nextPow d₁ w − w ≥ c · w · (2 + log w)^(−C)` that feeds `Transfer.Sec27Data`.  What is still
+missing for the `σ = 1` case is the positivity of the fair window law on the covered interval
+(`Transfer.PrefixData.hpos`), i.e. the Fourier/entropy part of the argument.  Note that the
+statement is listed as `category research open` in `google-deepmind/formal-conjectures`.
 -/
 
 /-- Erdős 124 for `k = 0`, in the form of the formal-conjectures statement.  (`erdos124_zero`
@@ -107,6 +149,86 @@ theorem erdos124_ne_zero_of_three_mem :
       3 / 2 < ∑ d ∈ D, (d - 1 : ℚ)⁻¹ → D.gcd id = 1 →
       ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k :=
   Erdos124.Lead.ne_zero_of_three_mem
+
+/-- **Unconditional positive-cutoff result** for the block `{4, 8, 16}` of powers of `2`: if
+`D ⊇ {4, 8, 16}`, `σ(D \ {4, 8, 16}) > 1` and `D \ {4, 8, 16}` contains an odd element, then the
+positive-cutoff statement holds for every `k ≠ 0`.  This is the case `h = 2` of
+`erdos124_ne_zero_of_power_block`; the block satisfies `2 σ({4, 8, 16}) = 38/35 ≥ 1`. -/
+theorem erdos124_ne_zero_of_block_4_8_16 :
+    ∀ k ≠ 0, ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) → ({4, 8, 16} : Finset ℕ) ⊆ D →
+      1 < ∑ d ∈ D \ {4, 8, 16}, (d - 1 : ℚ)⁻¹ → (∃ c ∈ D \ {4, 8, 16}, Odd c) →
+      ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+  intro k hk D hD hsub hσ ⟨c, hc, hodd⟩
+  refine erdos124_ne_zero_of_power_block k hk D {4, 8, 16} 2 hD hsub (by decide) ?_ ?_ hσ ?_
+  · intro x hx
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+    rcases hx with rfl | rfl | rfl
+    · exact ⟨2, by norm_num, by norm_num⟩
+    · exact ⟨3, by norm_num, by norm_num⟩
+    · exact ⟨4, by norm_num, by norm_num⟩
+  · have hs : (∑ d ∈ ({4, 8, 16} : Finset ℕ), (d - 1 : ℚ)⁻¹) = 19 / 35 := by
+      simp [Finset.sum_insert, Finset.mem_insert, Finset.mem_singleton]
+      norm_num
+    linarith
+  · exact ⟨c, hc, Nat.coprime_two_right.mpr hodd⟩
+
+/-- **Unconditional positive-cutoff result** for the block `{3, 9}` of powers of `3`: if
+`D ⊇ {3, 9}`, `σ(D \ {3, 9}) > 1` and `D \ {3, 9}` contains an element coprime to `3`, then the
+positive-cutoff statement holds for every `k ≠ 0`.  Here `2 σ({3, 9}) = 5/4 ≥ 1`. -/
+theorem erdos124_ne_zero_of_block_3_9 :
+    ∀ k ≠ 0, ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) → ({3, 9} : Finset ℕ) ⊆ D →
+      1 < ∑ d ∈ D \ {3, 9}, (d - 1 : ℚ)⁻¹ → (∃ c ∈ D \ {3, 9}, c.Coprime 3) →
+      ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+  intro k hk D hD hsub hσ hc
+  refine erdos124_ne_zero_of_power_block k hk D {3, 9} 3 hD hsub (by decide) ?_ ?_ hσ hc
+  · intro x hx
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+    rcases hx with rfl | rfl
+    · exact ⟨1, by norm_num, by norm_num⟩
+    · exact ⟨2, by norm_num, by norm_num⟩
+  · have hs : (∑ d ∈ ({3, 9} : Finset ℕ), (d - 1 : ℚ)⁻¹) = 5 / 8 := by
+      simp [Finset.sum_insert, Finset.mem_singleton]
+      norm_num
+    linarith
+
+/-- **Unconditional positive-cutoff result** for the block `{3, 27}` of powers of `3`: if
+`D ⊇ {3, 27}`, `σ(D \ {3, 27}) > 1` and `D \ {3, 27}` contains an element coprime to `3`, then the
+positive-cutoff statement holds for every `k ≠ 0`.  Here `2 σ({3, 27}) = 14/13 ≥ 1`. -/
+theorem erdos124_ne_zero_of_block_3_27 :
+    ∀ k ≠ 0, ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) → ({3, 27} : Finset ℕ) ⊆ D →
+      1 < ∑ d ∈ D \ {3, 27}, (d - 1 : ℚ)⁻¹ → (∃ c ∈ D \ {3, 27}, c.Coprime 3) →
+      ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+  intro k hk D hD hsub hσ hc
+  refine erdos124_ne_zero_of_power_block k hk D {3, 27} 3 hD hsub (by decide) ?_ ?_ hσ hc
+  · intro x hx
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+    rcases hx with rfl | rfl
+    · exact ⟨1, by norm_num, by norm_num⟩
+    · exact ⟨3, by norm_num, by norm_num⟩
+  · have hs : (∑ d ∈ ({3, 27} : Finset ℕ), (d - 1 : ℚ)⁻¹) = 7 / 13 := by
+      simp [Finset.sum_insert, Finset.mem_singleton]
+      norm_num
+    linarith
+
+/-- **Unconditional positive-cutoff result** for the block `{3, 9, 27}` of powers of `3`: if
+`D ⊇ {3, 9, 27}`, `σ(D \ {3, 9, 27}) > 1` and `D \ {3, 9, 27}` contains an element coprime to `3`,
+then the positive-cutoff statement holds for every `k ≠ 0`.  Here `2 σ({3, 9, 27}) = 69/52 ≥ 1`. -/
+theorem erdos124_ne_zero_of_block_3_9_27 :
+    ∀ k ≠ 0, ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) → ({3, 9, 27} : Finset ℕ) ⊆ D →
+      1 < ∑ d ∈ D \ {3, 9, 27}, (d - 1 : ℚ)⁻¹ → (∃ c ∈ D \ {3, 9, 27}, c.Coprime 3) →
+      ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k := by
+  intro k hk D hD hsub hσ hc
+  refine erdos124_ne_zero_of_power_block k hk D {3, 9, 27} 3 hD hsub (by decide) ?_ ?_ hσ hc
+  · intro x hx
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+    rcases hx with rfl | rfl | rfl
+    · exact ⟨1, by norm_num, by norm_num⟩
+    · exact ⟨2, by norm_num, by norm_num⟩
+    · exact ⟨3, by norm_num, by norm_num⟩
+  · have hs : (∑ d ∈ ({3, 9, 27} : Finset ℕ), (d - 1 : ℚ)⁻¹) = 69 / 104 := by
+      simp [Finset.sum_insert, Finset.mem_insert, Finset.mem_singleton]
+      norm_num
+    linarith
 
 /-- The analytic cap-cover property: for some edge `E`, the subset sums of the labels below `Y`
 cover `[E, C_k(Y) − E]` for every large `Y`, and every further label satisfies the propagation

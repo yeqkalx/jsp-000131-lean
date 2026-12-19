@@ -9,3 +9,23 @@ rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Erdos124"
+
+[[lean_lib]]
+name = "ExternalMatveev"
+srcDir = "External"
+roots = ["Matveev", "Matveev.Audit"]
+
+[[lean_lib]]
+name = "ExternalSubspace"
+srcDir = "External/Subspace"
+roots = [
+  "QuantitativeSubspace.FormIntervalResult",
+  "QuantitativeSubspace.FormIntervalCount",
+  "STForMathlib.RingTheory.MvPolynomial.ExcessBezout"
+]
+globs = [
+  "ArithmeticHeights.+",
+  "DiophantineApproximation.+",
+  "QuantitativeSubspace.+",
+  "STForMathlib.+"
+]

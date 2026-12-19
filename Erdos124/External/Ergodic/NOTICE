@@ -1,0 +1,20 @@
+Portions of this directory are adapted from the Apache-2.0 repository
+`sascha2718/lean-fractal-geometry`
+(https://github.com/sascha2718/lean-fractal-geometry), commit
+2f3f2589cf364811ba240b2195a583cd2228f870.
+
+Upstream components referenced:
+- FractalGeometry.Ergodic.Birkhoff (Birkhoff maximal and pointwise ergodic theorems)
+- FractalGeometry.Ergodic.Kingman (Kingman subadditive ergodic theorem)
+- FractalGeometry.Entropy.Finite (finite Shannon entropy)
+- FractalGeometry.Dimension.Exact and BoxLike.MassDistribution (local dimension and mass
+  distribution principle)
+
+All such portions, like the rest of the upstream FractalGeometry distribution, are licensed
+under the Apache License, Version 2.0 (see LICENSE).  Adaptations in this directory update
+imports/namespaces for Lean and Mathlib v4.37.0 and add Mathlib-based weak-convergence,
+Prokhorov, ergodic-decomposition, conditional-entropy and log-sum results.  Portions not
+derived from upstream are provided under the same Apache-2.0 terms for consistency.
+
+Upstream license and source metadata are available in the repository's `provenance/`
+directory.
